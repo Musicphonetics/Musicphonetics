@@ -1,7 +1,7 @@
 // A single, very subtle headline that drifts across the very top of the site.
 // Server-rendered (pure CSS animation) so there is no layout shift on load.
 // To change the words, edit HEADLINE, that is the only thing you need to touch.
-const HEADLINE = "Music education + the technology behind how it's learned · Delhi NCR · Online · Building globally";
+const HEADLINE = "A structured music school · 10+ years · 1,100+ students taught · Delhi NCR & Online · Trinity-recognised pathways";
 
 export function TopTicker() {
   return (
