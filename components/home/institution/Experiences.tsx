@@ -3,10 +3,12 @@ import Link from "next/link";
 import { REVIEWS, BRAND } from "@/lib/data";
 
 const GALLERY = [
-  { src: "/images/moments/03-stage-guitar.webp", alt: "Student performing guitar on stage", span: "row-span-2" },
-  { src: "/images/moments/04-award.webp", alt: "Student receiving an award", span: "" },
-  { src: "/images/moments/02-openmic.webp", alt: "Open mic performance", span: "" },
-  { src: "/images/moments/08-stage.webp", alt: "Students on stage", span: "col-span-2" },
+  { src: "/images/moments/03-stage-guitar.webp", alt: "Student performing guitar on stage" },
+  { src: "/images/moments/02-openmic.webp", alt: "Student at an open mic" },
+  { src: "/images/moments/08-stage.webp", alt: "Students performing on stage" },
+  { src: "/images/moments/01-celeb.webp", alt: "Students celebrating a milestone" },
+  { src: "/images/moments/04-award.webp", alt: "Student receiving an award" },
+  { src: "/images/moments/openmic-audience.webp", alt: "Audience at a Musicphonetics open mic" },
 ];
 
 const STATS = [
@@ -30,11 +32,11 @@ export function Experiences() {
           </p>
         </div>
 
-        {/* photo mosaic */}
-        <div className="mt-9 grid auto-rows-[150px] grid-cols-2 gap-3 sm:auto-rows-[190px] lg:grid-cols-4">
+        {/* uniform photo gallery */}
+        <div className="mt-9 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
           {GALLERY.map((g) => (
-            <div key={g.src} className={`relative overflow-hidden rounded-2xl border border-hairline ${g.span}`}>
-              <Image src={g.src} alt={g.alt} fill sizes="(max-width: 1024px) 50vw, 280px" className="object-cover" />
+            <div key={g.src} className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-hairline bg-mist">
+              <Image src={g.src} alt={g.alt} fill sizes="(max-width: 640px) 50vw, 33vw" className="object-cover object-center transition-transform duration-500 hover:scale-[1.03]" />
             </div>
           ))}
         </div>
