@@ -81,7 +81,7 @@ export const BRAND = {
 // ---------------------------------------------------------------------------
 export const NAV_LINKS = [
   { label: "Programmes", href: "/#programmes" },
-  { label: "How it works", href: "/#how" },
+  { label: "The Method", href: "/method" },
   { label: "Open Mic", href: "/open-mic" },
   { label: "Faculty", href: "/teachers" },
   { label: "Reviews", href: "/reviews" },

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Reveal } from "@/components/ui/Reveal";
 
 type P = { name: string; tag: string; body: string; img: string; alt: string };
 
@@ -11,7 +12,7 @@ const PROGRAMMES: P[] = [
 
 export function Programmes() {
   return (
-    <section className="bg-mist">
+    <section id="programmes" className="bg-mist">
       <div className="mx-auto max-w-6xl px-5 py-16 sm:px-6 lg:py-20">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div className="max-w-xl">
@@ -26,11 +27,11 @@ export function Programmes() {
         </div>
 
         <div className="mt-10 grid gap-5 md:grid-cols-3">
-          {PROGRAMMES.map((p) => (
+          {PROGRAMMES.map((p, i) => (
+            <Reveal key={p.name} as="div" delay={i * 80} className="h-full">
             <Link
-              key={p.name}
               href="/programs"
-              className="group overflow-hidden rounded-2xl border border-hairline bg-white shadow-card transition-all hover:-translate-y-0.5 hover:shadow-card-hover"
+              className="group flex h-full flex-col overflow-hidden rounded-2xl border border-hairline bg-white shadow-card transition-all hover:-translate-y-0.5 hover:shadow-card-hover"
             >
               <div className="relative aspect-[5/4] w-full overflow-hidden">
                 <Image
@@ -49,6 +50,7 @@ export function Programmes() {
                 <p className="mt-1.5 text-[0.9rem] leading-relaxed text-ink/60">{p.body}</p>
               </div>
             </Link>
+            </Reveal>
           ))}
         </div>
       </div>

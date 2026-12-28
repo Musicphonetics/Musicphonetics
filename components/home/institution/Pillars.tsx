@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { Reveal } from "@/components/ui/Reveal";
 
 type Pillar = { no: string; title: string; body: string; href: string; icon: ReactNode };
 
@@ -26,11 +27,11 @@ export function Pillars() {
           </h2>
         </div>
         <div className="mt-10 grid gap-3.5 sm:grid-cols-2 lg:grid-cols-5">
-          {PILLARS.map((p) => (
+          {PILLARS.map((p, i) => (
+            <Reveal key={p.no} as="div" delay={i * 60} className="h-full">
             <Link
-              key={p.no}
               href={p.href}
-              className="group flex flex-col rounded-2xl border border-hairline bg-white p-5 shadow-card transition-all hover:-translate-y-0.5 hover:shadow-card-hover"
+              className="group flex h-full flex-col rounded-2xl border border-hairline bg-white p-5 shadow-card transition-all hover:-translate-y-0.5 hover:shadow-card-hover"
             >
               <span className="flex items-center justify-between">
                 <span className="text-gold">{p.icon}</span>
@@ -39,6 +40,7 @@ export function Pillars() {
               <h3 className="mt-4 font-display text-lg font-semibold text-ink">{p.title}</h3>
               <p className="mt-1.5 text-[0.84rem] leading-relaxed text-ink/60">{p.body}</p>
             </Link>
+            </Reveal>
           ))}
         </div>
       </div>

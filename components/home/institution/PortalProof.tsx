@@ -9,7 +9,7 @@ const POINTS = [
 
 export function PortalProof() {
   return (
-    <section className="bg-ink text-paper">
+    <section id="portal" className="bg-ink text-paper">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:py-24">
         <div>
           <p className="text-[0.72rem] font-semibold uppercase tracking-[0.2em] text-gold">The parent portal</p>

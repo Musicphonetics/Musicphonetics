@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { REVIEWS, BRAND } from "@/lib/data";
+import { Reveal } from "@/components/ui/Reveal";
 
 const GALLERY = [
   { src: "/images/moments/03-stage-guitar.webp", alt: "Student performing guitar on stage" },
@@ -14,7 +15,7 @@ const GALLERY = [
 const STATS = [
   { v: BRAND.yearsExperience, l: "Years teaching" },
   { v: BRAND.studentsTaught, l: "Students taught" },
-  { v: "Quarterly", l: "Performances" },
+  { v: "1:1", l: "Every lesson" },
 ];
 
 export function Experiences() {
@@ -34,10 +35,10 @@ export function Experiences() {
 
         {/* uniform photo gallery */}
         <div className="mt-9 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
-          {GALLERY.map((g) => (
-            <div key={g.src} className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-hairline bg-mist">
-              <Image src={g.src} alt={g.alt} fill sizes="(max-width: 640px) 50vw, 33vw" className="object-cover object-center transition-transform duration-500 hover:scale-[1.03]" />
-            </div>
+          {GALLERY.map((g, i) => (
+            <Reveal key={g.src} as="div" delay={i * 60} className="group relative aspect-[4/3] overflow-hidden rounded-2xl border border-hairline bg-mist">
+              <Image src={g.src} alt={g.alt} fill sizes="(max-width: 640px) 50vw, 33vw" className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+            </Reveal>
           ))}
         </div>
 
