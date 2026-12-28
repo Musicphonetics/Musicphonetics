@@ -16,9 +16,8 @@ import {
   whatsappTrialLink,
 } from "@/lib/data";
 import { FOUNDER, FOUNDER_HIGHLIGHTS } from "@/lib/founder";
-import { TIERS } from "@/lib/programTiers";
+import { Packages } from "@/components/packages/Packages";
 import { PROGRAMMES } from "@/lib/programmes";
-import { FOUNDATION_ROADMAP } from "@/lib/home-config";
 
 // One plain, static, scrollable page. No animation, no client-side scripts.
 // All copy comes from the content files so it only needs editing in one place.
@@ -43,7 +42,7 @@ const CONTENTS = [
   ["why", "Why us"],
   ["learn", "What you learn"],
   ["method", "Method"],
-  ["fees", "Programmes & fees"],
+  ["packages", "Packages & prices"],
   ["join", "How to join"],
   ["portal", "Parent portal"],
   ["teachers", "Teachers"],
@@ -103,7 +102,6 @@ const lineBtn = "rounded-full border border-white/25 px-6 py-3.5 text-base font-
 export default function HomePage() {
   const main = PROGRAMMES.find((p) => p.slug === "main")!;
   const foundation = PROGRAMMES.find((p) => p.slug === "foundation")!;
-  const tiers = [TIERS.foundation, TIERS.main, TIERS.signature, TIERS.abhishek];
 
   return (
     <>
@@ -160,14 +158,14 @@ export default function HomePage() {
         </p>
       </Section>
 
-      <Section id="learn" title="What you learn" tinted intro="Guitar, keyboard and piano, and vocals. Complete beginners start with the Foundation; everyone else follows the Main Pathway.">
+      <Section id="learn" title="What you learn" tinted intro="Guitar, keyboard and piano, and vocals. Beginners can start with the Foundation Package; learners ready for the regular level join the Main Package after an assessment.">
         <div className="grid gap-4 md:grid-cols-2">
           <div className={card}>
             <h3 className="mb-3 font-display text-lg font-semibold text-ink">Beginners (Foundation)</h3>
             <Ticks items={foundation.whatLearn} />
           </div>
           <div className={card}>
-            <h3 className="mb-3 font-display text-lg font-semibold text-ink">Main Pathway</h3>
+            <h3 className="mb-3 font-display text-lg font-semibold text-ink">Main Package</h3>
             <Ticks items={main.whatLearn} />
           </div>
         </div>
@@ -182,35 +180,10 @@ export default function HomePage() {
             </li>
           ))}
         </ol>
-        <h3 className="mt-9 font-display text-xl font-semibold text-ink">The beginner roadmap, chapter by chapter</h3>
-        <dl className="mt-3 space-y-3">
-          {FOUNDATION_ROADMAP.map((r) => (
-            <div key={r.n}>
-              <dt className="font-semibold text-ink">Chapter {r.n}: {r.name}</dt>
-              <dd className="text-[0.95rem] leading-relaxed text-ink/70">{r.learn}</dd>
-            </div>
-          ))}
-        </dl>
       </Section>
 
-      <Section id="fees" title="Programmes and fees" tinted intro="Every class is one hour. A monthly plan is 8 classes.">
-        <div className="space-y-4">
-          {tiers.map((t) => (
-            <div key={t.key} className={card}>
-              <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <h3 className="font-display text-xl font-semibold text-ink">{t.name}</h3>
-                <p className="font-semibold text-ink">
-                  {t.strike && <span className="mr-2 font-normal text-ink/45 line-through">{t.strike}</span>}
-                  {t.price}{t.unit ?? ""}
-                </p>
-              </div>
-              {t.badge && <p className="mt-1 text-sm font-medium text-deep-gold">{t.badge}</p>}
-              <p className="mt-2 text-sm text-ink/60">For: {t.forWhom}</p>
-              <p className="mb-3 mt-2 text-[0.95rem] leading-relaxed text-ink/70">{t.note}</p>
-              <Ticks items={t.points} />
-            </div>
-          ))}
-        </div>
+      <Section id="packages" title="Three learning packages" tinted intro="Choose where to start. No payment is taken when you enquire.">
+        <Packages />
       </Section>
 
       <Section id="join" title="How to join">
@@ -251,7 +224,7 @@ export default function HomePage() {
         <p className="mt-5"><Link href="/teachers" className="font-semibold text-deep-gold underline">Meet the teachers</Link></p>
       </Section>
 
-      <Section id="stage" title="Performances" tinted intro="Students on the Main Pathway get stage preparation and quarterly performance opportunities.">
+      <Section id="stage" title="Performances" tinted intro="Open mics and performance opportunities build practical musical experience, subject to scheduling and availability.">
         <div className="grid grid-cols-2 gap-3 md:grid-cols-3">
           {PHOTOS.map(([src, alt]) => (
             <div key={src} className="relative aspect-[4/3] overflow-hidden rounded-xl">

@@ -28,23 +28,20 @@ METHOD: every student gets ONE teacher matched to them, ONE clear structured
 method, and every class is tracked. Progress is deliberate and long-term — real
 musicianship, not random song copying.
 
-PROGRAMS & PRICING (per month, 8 classes/month, one hour each):
-- Foundation — ₹10,000/mo (offer) / ₹15,000 list. A 32-class beginner journey in
-  4 stages of 8 classes:
-    1) EXPLORE (classes 1–8): posture, first clean sound, rhythm, practice habit.
-    2) PLAY (9–16): first notes/chords/scales, steady rhythm, first song section.
-    3) MAKE MUSIC (17–24): full songs with timing and growing confidence.
-    4) PERFORM (25–32): a performance piece; readiness for the Main Pathway.
-- Main Musicphonetics Pathway — ₹15,000/mo. Ongoing structured growth: theory,
-  ear training, technique, performance; a fresh monthly goal each month.
-- Director's Circle — by consultation (fees set personally). Direct mentorship
-  personally with the Director. One big monthly goal broken into 8 defined
-  mentorship classes; concierge scheduling; showcase performances.
+PACKAGES & PRICING:
+- Foundation Package — ₹8,000 for 8 classes, valid 3 months from enrolment.
+  Only for beginners and fresh learners. Introductory, not recurring. After the
+  3-month foundation period the next package is the Main Package at ₹12,000 for
+  8 classes; it needs the student's confirmation and never renews automatically.
+- Main Package — ₹12,000 for 8 classes. The standard package, for Foundation
+  graduates or direct entry after an assessment.
+- Learn with the Directors — ₹2,000 onwards per class (no confirmed upper
+  price). Personal sessions directly with the Directors.
 
-FEES & POLICY: billed monthly, in advance, only in the Musicphonetics name via a
-secure gateway. The first month is pro-rated from the start date to the month
-end; after that it is the same amount on the 1st of each month. 8 classes are to
-be completed within 35 days of the cycle start. Missed classes are rescheduled
+FEES & POLICY: paid only in the Musicphonetics name via a secure gateway.
+Foundation classes are valid for 3 months from enrolment and nothing renews or
+is charged automatically. For Main Package billing dates and class validity,
+refer to the enrolment agreement or the office. Missed classes are rescheduled
 where possible, subject to teacher availability. To pause/withdraw, tell the
 office before the next billing date. Completed months are non-refundable.
 

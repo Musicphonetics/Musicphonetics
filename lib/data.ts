@@ -3,6 +3,7 @@
 // Edit copy, prices, reviews, and the WhatsApp number here.
 // ============================================================================
 
+import { LEARNING_PACKAGES } from "./packages";
 import type {
   FaqItem,
   Package,
@@ -81,7 +82,7 @@ export const BRAND = {
 // ---------------------------------------------------------------------------
 export const NAV_LINKS = [
   { label: "Why us", href: "/#why" },
-  { label: "Fees", href: "/#fees" },
+  { label: "Packages", href: "/#packages" },
   { label: "Teachers", href: "/#teachers" },
   { label: "Performances", href: "/#stage" },
   { label: "Reviews", href: "/#reviews" },
@@ -94,7 +95,7 @@ export const TRUST_LINE = `${BRAND.yearsExperience} years · ${BRAND.studentsTau
 // Simplified footer navigation per go-live spec.
 export const FOOTER_NAV = [
   { label: "Home", href: "/" },
-  { label: "Programmes", href: "/#fees" },
+  { label: "Programmes", href: "/#packages" },
   { label: "Open Mic & Chai", href: "/open-mic" },
   { label: "Student activation", href: "/activate" },
   { label: "Curriculum", href: "/curriculum" },
@@ -332,55 +333,16 @@ export const REVIEWS: Review[] = [
 // Packages / Learning Paths, exact copy per spec.
 // TODO(pricing): update prices here when packages change.
 // ---------------------------------------------------------------------------
-export const PACKAGES: Package[] = [
-  {
-    key: "Foundation",
-    name: "Foundation",
-    tagline: "Structured, one-to-one music education to a real standard.",
-    priceFrom: "from ₹15,000",
-    unit: "/month · 8 classes (₹1,500/class)",
-    bullets: [
-      "Verified faculty (7-stage selection)",
-      "Structured one-to-one method",
-      "Monthly progress reports",
-      "Home, online, or South Delhi centre",
-      "Exam-pathway access (Trinity-recognised)",
-    ],
-  },
-  {
-    key: "Signature",
-    name: "Signature",
-    tagline: "Our most-chosen path, senior faculty and dedicated exam prep.",
-    priceFrom: "from ₹18,000",
-    unit: "/month · 8 classes (₹2,250/class)",
-    featured: true,
-    badge: "Most chosen",
-    bullets: [
-      "Everything in Foundation, plus:",
-      "Hand-picked senior faculty",
-      "Priority scheduling",
-      "Detailed reports + lesson recordings",
-      "Dedicated exam prep & featured performances",
-    ],
-  },
-  {
-    key: "Director's Circle",
-    name: "Director's Circle",
-    tagline: "Personally with the Director, full artist development.",
-    priceFrom: "From ₹2,500",
-    unit: "/ class · by consultation (up to ₹5,000) · limited seats",
-    premium: true,
-    application: true,
-    badge: "By application · limited seats",
-    bullets: [
-      "Personally with the Director (Abhishek)",
-      "Concierge scheduling",
-      "Full artist development",
-      "Showcase performances",
-      "A direct line to the Director",
-    ],
-  },
-];
+export const PACKAGES: Package[] = LEARNING_PACKAGES.map((p) => ({
+  key: p.id,
+  name: p.name,
+  tagline: p.who,
+  priceFrom: p.price,
+  unit: p.per,
+  bullets: p.notice ? [...p.points, p.notice] : p.points,
+  featured: p.featured,
+  premium: p.id === "directors",
+}));
 
 export const PACKAGES_NOTE =
   "Every student follows a personalised pathway. Final teacher, slot, and confirmation are handled personally by the Musicphonetics team.";
@@ -419,7 +381,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     q: "How many classes are included in one cycle?",
-    a: "A standard learning cycle is eight classes, giving students a steady monthly rhythm that builds real momentum.",
+    a: "The Foundation Package and the Main Package each include eight classes. The Foundation classes are valid for three months from enrolment. Sessions with the Directors are priced per class.",
   },
   {
     q: "How do parents track progress?",

@@ -77,7 +77,7 @@ export default function AreaPage({ params }: { params: { area: string } }) {
           telephone: PHONE_DISPLAY,
           areaServed: area.neighbourhoods.map((n) => ({ "@type": "Place", name: n })),
         },
-        offers: { "@type": "Offer", priceCurrency: "INR", price: "15000", url: `${SITE_URL}/start` },
+        offers: { "@type": "Offer", priceCurrency: "INR", price: "12000", url: `${SITE_URL}/start` },
       };
   const breadcrumb = breadcrumbJsonLd([
     { name: "Home", path: "/" },
@@ -149,7 +149,7 @@ export default function AreaPage({ params }: { params: { area: string } }) {
             </div>
           ))}
         </div>
-        <p className="mt-6"><Link href="/programs" className="font-semibold text-[#7A5E0F]">See full programme details</Link></p>
+        <p className="mt-6"><Link href="/#packages" className="font-semibold text-[#7A5E0F]">See the packages</Link></p>
       </Section>
 
       {/* Why us */}
