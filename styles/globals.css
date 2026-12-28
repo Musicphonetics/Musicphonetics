@@ -340,8 +340,6 @@
 /* Top headline ticker (components/layout/TopTicker.tsx): a slim 1.75rem bar
    fixed above the navbar. Shift the fixed navbar and main content down by its
    height. body-scoped selector so it out-ranks Tailwind's .top-0 on .site-nav. */
-body .site-nav { top: 1.75rem; }
-#main { padding-top: calc(4rem + 1.75rem); }
 
 /* The single headline drifts leftwards forever. Two identical copies sit in the
    track and it translates -50%, so the loop is seamless. Subtle and slow;
@@ -363,7 +361,7 @@ html { scroll-behavior: smooth; }
    stays smooth even when scrolled fast. A remembered intrinsic size keeps the
    scrollbar stable. Sections that paint decoration outside their own box can
    opt out with .no-cv. Anchor jumps clear the fixed ticker + nav. */
-html:not([data-deck]) #main section[id] { scroll-margin-top: calc(4rem + 1.75rem); }
+html:not([data-deck]) #main section[id] { scroll-margin-top: 4rem; }
 html:not([data-deck]) #main > section:not(.no-cv) {
   content-visibility: auto;
   contain-intrinsic-size: auto 720px;

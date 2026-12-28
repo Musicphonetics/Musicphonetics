@@ -80,12 +80,12 @@ export const BRAND = {
 // Primary navigation
 // ---------------------------------------------------------------------------
 export const NAV_LINKS = [
-  { label: "Programmes", href: "/#programmes" },
-  { label: "The Method", href: "/method" },
-  { label: "Open Mic", href: "/open-mic" },
-  { label: "Faculty", href: "/teachers" },
-  { label: "Reviews", href: "/reviews" },
-  { label: "Founder", href: "/founder" },
+  { label: "Why us", href: "/#why" },
+  { label: "Fees", href: "/#fees" },
+  { label: "Teachers", href: "/#teachers" },
+  { label: "Performances", href: "/#stage" },
+  { label: "Reviews", href: "/#reviews" },
+  { label: "FAQ", href: "/#faq" },
 ];
 
 // Trust line shown under the hero and elsewhere.
@@ -94,7 +94,7 @@ export const TRUST_LINE = `${BRAND.yearsExperience} years · ${BRAND.studentsTau
 // Simplified footer navigation per go-live spec.
 export const FOOTER_NAV = [
   { label: "Home", href: "/" },
-  { label: "Programmes", href: "/#programmes" },
+  { label: "Programmes", href: "/#fees" },
   { label: "Open Mic & Chai", href: "/open-mic" },
   { label: "Student activation", href: "/activate" },
   { label: "Curriculum", href: "/curriculum" },

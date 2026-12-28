@@ -58,7 +58,7 @@ export default function ProgrammePage({ params }: { params: { slug: string } }) 
           <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(35,40,52,0.9),transparent)]" />
         </div>
         <div className="container-mp relative py-20 sm:py-28">
-          <Link href="/#programmes" className="inline-flex items-center gap-1.5 text-sm text-ivory/70 transition-colors hover:text-gold">
+          <Link href="/#fees" className="inline-flex items-center gap-1.5 text-sm text-ivory/70 transition-colors hover:text-gold">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
             All programmes
           </Link>

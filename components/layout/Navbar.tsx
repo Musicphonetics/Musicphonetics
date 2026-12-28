@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Logo } from "./Logo";
 import { NAV_LINKS } from "@/lib/data";
@@ -10,21 +9,9 @@ import { cn } from "@/lib/utils";
 // The "Book an assessment" CTA opens the Trial Portal (no WhatsApp).
 const TRIAL = "/studio";
 
-// Institution nav: transparent (dark ink) over the light home hero, solid
-// charcoal on scroll. Right cluster is a quiet "Parent login" link + the action.
+// Solid charcoal nav on every page. Right cluster is a quiet "Parent login" link + the action.
 export function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  // The home hero is dark, so the nav is always light-on-dark; only the
-  // background goes from transparent (over the hero) to solid charcoal on scroll.
-  const atTop = usePathname() === "/" && !scrolled && !open;
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -36,12 +23,7 @@ export function Navbar() {
 
   return (
     <header
-      className={cn(
-        "site-nav fixed inset-x-0 top-0 z-50 transition-all duration-300",
-        atTop
-          ? "border-b border-transparent bg-transparent"
-          : "border-b border-white/10 bg-charcoal/95 backdrop-blur-md"
-      )}
+      className="site-nav fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-charcoal"
     >
       <nav className="container-mp flex h-16 items-center justify-between gap-4">
         <Logo invert />
