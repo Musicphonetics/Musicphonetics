@@ -83,7 +83,7 @@ export default function HomePage() {
       <JsonLd data={org} />
 
       <section className="no-cv bg-ink text-paper">
-        <div className="mx-auto grid max-w-6xl items-center gap-8 px-5 py-10 sm:px-6 lg:grid-cols-[1.2fr_1fr] lg:py-16">
+        <div className="mx-auto grid max-w-6xl items-center gap-8 px-5 py-10 sm:px-6 lg:grid-cols-[1fr_1.3fr] lg:py-16">
           <div>
             <h1 className="font-display text-[2.2rem] font-semibold leading-[1.1] sm:text-[3rem]">Learn music, one-to-one.</h1>
             <p className="mt-4 max-w-md text-lg leading-relaxed text-paper/75">
@@ -94,8 +94,8 @@ export default function HomePage() {
               <a href="#packages" className="rounded-full border border-white/25 px-6 py-3.5 font-semibold text-paper">See fees</a>
             </div>
           </div>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-            <Image src="/images/home/cover.webp" alt="A keyboard with a music stand and handwritten notes" fill priority sizes="(max-width: 1024px) 100vw, 480px" className="object-cover object-center" />
+          <div className="relative aspect-[16/9] overflow-hidden rounded-2xl">
+            <Image src="/images/home/cover.webp" alt="A keyboard set up in a living room for a home lesson" fill priority sizes="(max-width: 1024px) 100vw, 640px" className="object-cover object-center" />
           </div>
         </div>
       </section>
@@ -104,7 +104,7 @@ export default function HomePage() {
         <div className="grid gap-4 md:grid-cols-3">
           {CLASSES.map((c) => (
             <article key={c.name} className="overflow-hidden rounded-2xl border border-hairline bg-white">
-              <div className="relative aspect-[4/5]">
+              <div className="relative aspect-[4/3]">
                 <Image src={c.img} alt={c.alt} fill sizes="(max-width: 768px) 100vw, 360px" className="object-cover" />
               </div>
               <div className="p-4">
