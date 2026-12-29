@@ -146,6 +146,6 @@ export function upgradeMessage(studentName: string): string {
     `Over the last cycle the student worked through the beginner foundation chapters and is now ready for the next level. ` +
     `The recommended next step is the Main Musicphonetics Pathway, where we focus on stronger progress, theory, confidence, ` +
     `performance preparation and grade-oriented direction where applicable. From the next cycle the student can move to the ` +
-    `Main Package at ₹12,000 for 8 classes, whenever you confirm. I'll personally guide the transition so the progress continues smoothly.`
+    `Main Package at ₹12,000/month (8 classes, two a week). I'll personally guide the transition so the progress continues smoothly.`
   );
 }

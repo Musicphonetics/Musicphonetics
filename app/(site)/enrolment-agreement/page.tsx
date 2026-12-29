@@ -40,7 +40,6 @@ const SECTIONS: { h: string; p?: string[]; li?: string[] }[] = [
     h: "Class validity - finishing each set on time",
     p: [
       "Each paid set of classes is valid for 35 days from the date the set begins. This keeps learning regular and continuous, which is when students actually progress.",
-      "Exception: the Foundation Package (8 classes) is valid for 3 months from the date of enrolment. The 35-day period below does not apply to it.",
     ],
     li: [
       "You will see the validity date for the current set in the student portal, and a reminder as it approaches.",
@@ -101,7 +100,7 @@ const SECTIONS: { h: string; p?: string[]; li?: string[] }[] = [
 const ACK = [
   "I have read and understood this Enrolment Agreement.",
   "I agree to pay fees only through the official Musicphonetics payment channel, and not directly to any teacher.",
-  "I understand each paid set of classes is valid for 35 days from when it begins, and that classes not completed within that window may lapse unless we agree otherwise in writing (the Foundation Package is valid for 3 months from enrolment).",
+  "I understand each paid set of classes is valid for 35 days from when it begins, and that classes not completed within that window may lapse unless we agree otherwise in writing.",
   "I understand teachers are verified in good faith but their future conduct is not guaranteed, and that each teacher is personally responsible for their own acts.",
   "I understand Musicphonetics is not liable for a teacher’s independent wrongful acts (such as theft or misconduct), and that any such claim lies against that individual.",
   "I will keep guardian awareness for my minor child and report any safety concern immediately.",

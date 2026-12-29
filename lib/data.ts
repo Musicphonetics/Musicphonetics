@@ -370,7 +370,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     q: "How many classes are included in one cycle?",
-    a: "The Foundation Package and the Main Package each include eight classes. The Foundation classes are valid for three months from enrolment. Sessions with the Directors are priced per class.",
+    a: "The Foundation and Main Packages give 8 classes a month, twice a week. The Foundation price of ₹8,000 a month is for beginners for the first three months, after which you move to the Main Package at ₹12,000 a month. Classes with the Directors are priced per class.",
   },
   {
     q: "How do parents track progress?",

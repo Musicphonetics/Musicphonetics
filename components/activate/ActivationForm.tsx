@@ -116,7 +116,7 @@ export function ActivationForm() {
         <span>
           I have read and agree to the{" "}
           <Link href="/enrolment-agreement" target="_blank" className="font-semibold text-gold underline underline-offset-4">Enrolment Agreement &amp; Parent Acknowledgement</Link>
-          {" "}(fees, class validity, safety, teacher verification and liability).
+          {" "}(fees, 35-day class validity, safety, teacher verification and liability).
         </span>
       </label>
 
@@ -130,7 +130,7 @@ export function ActivationForm() {
       <p className="mt-3 text-center text-[11px] leading-relaxed text-ivory/55">
         By activating, you agree to all our{" "}
         <Link href="/enrolment-agreement" target="_blank" className="font-semibold text-gold underline underline-offset-2">Terms &amp; Conditions</Link>,
-        including that each paid set of classes is valid for 35 days (Foundation Package: 3 months from enrolment).
+        including that each paid set of classes is valid for 35 days.
       </p>
 
       {error && (

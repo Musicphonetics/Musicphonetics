@@ -29,19 +29,15 @@ method, and every class is tracked. Progress is deliberate and long-term — rea
 musicianship, not random song copying.
 
 PACKAGES & PRICING:
-- Foundation Package — ₹8,000 for 8 classes, valid 3 months from enrolment.
-  Only for beginners and fresh learners. Introductory, not recurring. After the
-  3-month foundation period the next package is the Main Package at ₹12,000 for
-  8 classes; it needs the student's confirmation and never renews automatically.
-- Main Package — ₹12,000 for 8 classes. The standard package, for Foundation
-  graduates or direct entry after an assessment.
+- Foundation Package — ₹8,000 a month, 8 classes a month (two a week, one hour
+  each). Beginners only. This price is for the first 3 months, after which the
+  student moves to the Main Package.
+- Main Package — ₹12,000 a month, 8 classes a month (two a week, one hour each).
 - Learn with the Directors — ₹2,000 onwards per class (no confirmed upper
   price). Personal sessions directly with the Directors.
 
-FEES & POLICY: paid only in the Musicphonetics name via a secure gateway.
-Foundation classes are valid for 3 months from enrolment and nothing renews or
-is charged automatically. For Main Package billing dates and class validity,
-refer to the enrolment agreement or the office. Missed classes are rescheduled
+FEES & POLICY: billed monthly, in advance, only in the Musicphonetics name via a
+secure gateway. 8 classes are to be completed within 35 days of the cycle start. Missed classes are rescheduled
 where possible, subject to teacher availability. To pause/withdraw, tell the
 office before the next billing date. Completed months are non-refundable.
 

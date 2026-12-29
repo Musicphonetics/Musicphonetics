@@ -36,7 +36,7 @@ export function Packages() {
         ))}
       </div>
 
-      <h3 className="mt-8 font-semibold text-ink">The learning experience</h3>
+      <h3 className="mt-8 font-semibold text-ink">What you get</h3>
       <ul className="mt-3 grid gap-2 text-[0.92rem] text-ink/75 sm:grid-cols-2 lg:grid-cols-3">
         {LEARNING_BENEFITS.map((b) => (
           <li key={b.title}><strong className="text-ink">{b.title}:</strong> {b.text}</li>

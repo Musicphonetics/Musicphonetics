@@ -18,31 +18,31 @@ export const LEARNING_PACKAGES: LearningPackage[] = [
   {
     id: "foundation",
     name: "Foundation Package",
-    who: "Only for beginners and fresh learners",
+    who: "For beginners only",
     price: "₹8,000",
-    per: "8 classes · valid for 3 months from enrolment",
+    per: "a month, for the first 3 months",
     points: [
-      "8 music classes, to be taken within 3 months",
-      "Build your fundamentals",
-      "Develop a consistent learning routine",
-      "For little or no prior experience",
+      "8 classes a month, twice a week",
+      "1 hour each class",
+      "Start from zero: holding the instrument, first notes, chords and rhythm",
+      "Get into the habit of practising regularly",
     ],
-    notice:
-      "Introductory price, not a recurring discount. After the 3-month foundation period, the next package is the Main Package: ₹12,000 for 8 classes. It begins only when you confirm. Nothing renews or is charged automatically.",
+    notice: "₹8,000 is the price for your first 3 months. After that you move to the Main Package at ₹12,000 a month.",
     cta: "Enquire about Foundation",
   },
   {
     id: "main",
     name: "Main Package",
-    who: "The standard Musicphonetics learning package",
+    who: "For students who know the basics",
     price: "₹12,000",
-    per: "8 classes",
+    per: "a month",
     points: [
-      "8 music classes",
-      "Structured skill development",
-      "Practical application and consistency",
-      "Continued musical growth",
-      "For Foundation graduates, or direct entry after an assessment",
+      "8 classes a month, twice a week",
+      "1 hour each class",
+      "Skills in the right order: technique, chords, scales, rhythm and reading music",
+      "Use what you learn: play full songs and practise every week",
+      "Keep getting better: harder pieces, playing by ear, music theory and confidence on stage",
+      "Join after Foundation, or directly after an assessment",
     ],
     cta: "Enquire about Main",
     featured: true,
@@ -50,27 +50,26 @@ export const LEARNING_PACKAGES: LearningPackage[] = [
   {
     id: "directors",
     name: "Learn with the Directors of Musicphonetics",
-    who: "Direct access to the leadership of the institution",
+    who: "Learn from the people who run Musicphonetics",
     price: "₹2,000 onwards",
     per: "per class",
     points: [
-      "Personal sessions directly with the Directors",
-      "Direct guidance and mentorship",
-      "Specialised musical development",
-      "Priced by the class, not as an 8-class package",
+      "One-to-one classes with the Directors",
+      "Personal advice on what to work on next",
+      "Help with a particular goal, such as an exam or a performance",
+      "You pay for each class. Days and timings are arranged with you",
     ],
     cta: "Enquire with the Directors",
   },
 ];
 
 export const LEARNING_BENEFITS: { title: string; text: string }[] = [
-  { title: "Recorded classes", text: "Eight class recordings for revision and practice." },
-  { title: "Student portal", text: "Access to the Musicphonetics student portal." },
-  { title: "Attendance records", text: "A structured attendance sheet to track your classes." },
-  { title: "AI-assisted progress tracking", text: "Technology-assisted tracking of progress and of areas to improve." },
-  { title: "Progress reviews", text: "Structured reviews of your development and next learning goals." },
-  { title: "Open mics and performances", text: "Chances to perform and gain real musical experience, subject to scheduling and availability." },
+  { title: "Recorded classes", text: "Eight class recordings to revise and practise with." },
+  { title: "Student portal", text: "Your own login for the Musicphonetics student portal." },
+  { title: "Attendance records", text: "A sheet that shows the classes you have taken." },
+  { title: "AI-assisted progress tracking", text: "Technology helps track your progress and shows what needs more work." },
+  { title: "Progress reviews", text: "We check how you are doing and decide what to learn next." },
+  { title: "Open mics and performances", text: "Chances to perform, depending on dates and available places." },
 ];
 
-export const BENEFITS_NOTE =
-  "Benefits depend on the actual service arrangements. We confirm what applies to your package before you enrol.";
+export const BENEFITS_NOTE = "We will tell you exactly what is included before you join.";

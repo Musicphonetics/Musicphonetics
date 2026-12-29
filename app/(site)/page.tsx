@@ -31,9 +31,18 @@ const CLASSES = [
 
 const PORTAL = [
   "What was taught in each class",
-  "Attendance and classes used",
-  "Homework and practice notes",
-  "Progress and fee records",
+  "Which classes you attended",
+  "Homework and what to practise",
+  "Your progress and fee receipts",
+];
+
+// Example screen only, with made-up details.
+const PREVIEW = [
+  ["Next class", "Thursday, 5:00 PM"],
+  ["Last class", "Changing between G, C and D chords"],
+  ["Homework", "Practise the chord changes for 10 minutes a day"],
+  ["Attendance", "5 of 8 classes done this month"],
+  ["Fees", "Paid for this month"],
 ];
 
 const NEXT = [
@@ -63,7 +72,7 @@ export default function HomePage() {
           <div>
             <h1 className="font-display text-[2.2rem] font-semibold leading-[1.1] sm:text-[3rem]">Learn music, one-to-one.</h1>
             <p className="mt-4 max-w-md text-lg leading-relaxed text-paper/75">
-              Guitar, keyboard, piano and vocals in Delhi NCR and online. 8 classes from ₹8,000 for beginners.
+              Guitar, keyboard, piano and vocals in Delhi NCR and online. Two classes a week. Beginners start at ₹8,000 a month for the first 3 months.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/enquire" className="rounded-full bg-gold px-6 py-3.5 font-semibold text-ink">Enquire now</Link>
@@ -97,22 +106,34 @@ export default function HomePage() {
         <Packages />
       </Section>
 
-      <Section id="portal" title="Student and parent portal">
-        <div className="grid items-start gap-8 lg:grid-cols-2">
+      <section id="portal" className="no-cv bg-paper font-body">
+        <div className="mx-auto grid max-w-6xl items-start gap-8 px-5 py-12 sm:px-6 lg:grid-cols-2 lg:py-16">
           <div>
-            <ul className="space-y-3 text-lg text-ink/80">
+            <h2 className="!font-body text-[1.6rem] font-bold leading-tight text-ink sm:text-[2rem]">Student and parent portal</h2>
+            <p className="mt-3 text-ink/70">Sign in to see how the classes are going.</p>
+            <ul className="mt-5 space-y-3 text-lg text-ink/80">
               {PORTAL.map((x) => (
                 <li key={x} className="flex gap-3"><span aria-hidden="true" className="text-deep-gold">✓</span><span>{x}</span></li>
               ))}
             </ul>
-            <Link href="/parent/login" className="mt-6 inline-block rounded-full bg-ink px-6 py-3.5 font-semibold text-paper">Parent login</Link>
+            <Link href="/parent/login" className="mt-6 inline-block rounded-full bg-gold px-6 py-3.5 font-semibold text-ink">Parent login</Link>
           </div>
-          <figure className="mx-auto w-full max-w-sm">
-            <Image src="/images/portal-preview.webp" alt="Illustration of the portal" width={1100} height={820} className="h-auto w-full rounded-2xl border border-hairline" />
-            <figcaption className="mt-2 text-center text-sm text-ink/55">Illustrative preview with sample data.</figcaption>
+          <figure className="w-full">
+            <div className="rounded-2xl border border-hairline bg-white p-5">
+              <p className="text-sm font-bold uppercase tracking-wide text-deep-gold">Student portal</p>
+              <dl className="mt-2 divide-y divide-hairline">
+                {PREVIEW.map(([k, v]) => (
+                  <div key={k} className="grid grid-cols-[7rem_1fr] gap-3 py-3">
+                    <dt className="text-sm font-semibold text-ink/55">{k}</dt>
+                    <dd className="text-[0.95rem] font-semibold text-ink">{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+            <figcaption className="mt-2 text-sm text-ink/55">Example screen with made-up details.</figcaption>
           </figure>
         </div>
-      </Section>
+      </section>
 
       <Section id="next" title="What happens next" tinted>
         <ol className="grid gap-4 md:grid-cols-3">

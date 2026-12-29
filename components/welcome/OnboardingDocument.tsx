@@ -74,8 +74,8 @@ export function OnboardingDocument() {
           <Field label="Programme" value={plan?.name || "Musicphonetics classes"} />
           <Field label="Instrument" value={instrument || "Confirmed on WhatsApp"} />
           <Field label="Current level" value={level || "Assessed in the first class"} />
-          <Field label="Classes" value={planKey === "foundation" ? "8 classes · 1 hour each" : "8 classes per month · 1 hour each"} />
-          <Field label={planKey === "foundation" ? "Package fee" : "Monthly fee"} value={monthly ? (planKey === "foundation" ? `${inr(monthly)} (one-time)` : `${inr(monthly)} / month`) : "As confirmed by the office"} />
+          <Field label="Classes" value="8 classes per month, two a week · 1 hour each" />
+          <Field label="Monthly fee" value={monthly ? `${inr(monthly)} / month${planKey === "foundation" ? " for 3 months, then ₹12,000" : ""}` : "As confirmed by the office"} />
         </div>
 
         {/* Your schedule */}
@@ -84,7 +84,7 @@ export function OnboardingDocument() {
           <Field label="Preferred days" value={days || "Confirmed on WhatsApp"} />
           <Field label="Mode of classes" value={mode || "Confirmed on WhatsApp"} />
           <Field label="Start date" value={startDate ? prettyDate(startDate) : "Confirmed on WhatsApp"} />
-          <Field label="Cycle" value={planKey === "foundation" ? "8 classes, valid for 3 months from enrolment" : "8 classes, to be completed within 35 days of your start"} />
+          <Field label="Cycle" value="8 classes, to be completed within 35 days of your start" />
         </div>
 
         {/* Your teacher */}
