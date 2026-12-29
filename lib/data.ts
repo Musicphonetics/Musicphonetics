@@ -84,6 +84,7 @@ export const NAV_LINKS = [
   { label: "Classes", href: "/#classes" },
   { label: "Fees", href: "/#packages" },
   { label: "Portal", href: "/#portal" },
+  { label: "Reviews", href: "/#reviews" },
   { label: "What's next", href: "/#next" },
 ];
 
@@ -94,6 +95,7 @@ export const TRUST_LINE = `${BRAND.yearsExperience} years · ${BRAND.studentsTau
 export const FOOTER_NAV = [
   { label: "Classes", href: "/#classes" },
   { label: "Fees", href: "/#packages" },
+  { label: "Reviews", href: "/#reviews" },
   { label: "Enquire", href: "/enquire" },
   { label: "Contact", href: "/contact" },
   { label: "Enrolment Agreement", href: "/enrolment-agreement" },

@@ -51,6 +51,21 @@ const NEXT = [
   { t: "Confirm and start", d: "You confirm the package and timings, then classes begin." },
 ];
 
+const REVIEW_SHOTS = [
+  { n: "01", by: "Suruchi Jain", w: 1000, h: 770 },
+  { n: "02", by: "dipanshu yadav", w: 1000, h: 510 },
+  { n: "04", by: "Nikhil Kapoor", w: 1000, h: 747 },
+  { n: "05", by: "Ritu Sharma", w: 1000, h: 749 },
+  { n: "03", by: "Manoj Kumar", w: 1000, h: 492 },
+  { n: "06", by: "Magy Kapoor", w: 1000, h: 465 },
+  { n: "07", by: "Priya Katoch", w: 1000, h: 398 },
+  { n: "08", by: "Elma tamanna Khatri", w: 1000, h: 404 },
+  { n: "09", by: "Kahkasha Siddiqui", w: 1000, h: 400 },
+  { n: "13", by: "Ishnita Nayantara Keskar", w: 1000, h: 581 },
+  { n: "12", by: "Kashish Aggarwal, Alexandra Braganza and Rajeev Kapoor", w: 995, h: 1000 },
+  { n: "10", by: "Arwind kumar, Archi Gupta, Aarushi Rastogi and Aarushi Sahni", w: 744, h: 1000 },
+];
+
 function Section({ id, title, tinted, children }: { id: string; title: string; tinted?: boolean; children: ReactNode }) {
   return (
     <section id={id} className={`no-cv ${tinted ? "bg-mist" : "bg-paper"}`}>
@@ -134,6 +149,15 @@ export default function HomePage() {
           </figure>
         </div>
       </section>
+
+      <Section id="reviews" title="Google reviews from parents and students">
+        <div className="gap-4 sm:columns-2 lg:columns-3">
+          {REVIEW_SHOTS.map((r) => (
+            <Image key={r.n} src={`/reviews/review-${r.n}.webp`} alt={`Google review by ${r.by}`} width={r.w} height={r.h} className="mb-4 h-auto w-full break-inside-avoid rounded-2xl" />
+          ))}
+        </div>
+        <p className="mt-2 text-sm text-ink/55">Screenshots as shown on Google.</p>
+      </Section>
 
       <Section id="next" title="What happens next" tinted>
         <ol className="grid gap-4 md:grid-cols-3">
