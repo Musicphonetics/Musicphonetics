@@ -24,9 +24,9 @@ const org = {
 };
 
 const CLASSES = [
-  { name: "Guitar", text: "Chords, technique and songs, one-to-one.", img: "/images/classes/jam.webp" },
-  { name: "Keyboard and Piano", text: "Hands, reading and musicianship, one-to-one.", img: "/images/classes/keys-duet.webp" },
-  { name: "Vocals", text: "Voice, pitch and performing, one-to-one.", img: "/images/classes/duet.webp" },
+  { name: "Guitar", text: "Chords, technique and songs, one-to-one.", img: "/images/home/guitar.webp", alt: "Playing an acoustic guitar" },
+  { name: "Keyboard and Piano", text: "Hands, reading and musicianship, one-to-one.", img: "/images/home/keyboard.webp", alt: "A young student's hands on a keyboard" },
+  { name: "Vocals", text: "Voice, pitch and performing, one-to-one.", img: "/images/home/piano.webp", alt: "Playing a grand piano" },
 ];
 
 const PORTAL = [
@@ -95,7 +95,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-            <Image src="/images/hero/slide-3.webp" alt="Guitar performance on stage" fill priority sizes="(max-width: 1024px) 100vw, 480px" className="object-cover object-center" />
+            <Image src="/images/home/cover.webp" alt="A keyboard with a music stand and handwritten notes" fill priority sizes="(max-width: 1024px) 100vw, 480px" className="object-cover object-center" />
           </div>
         </div>
       </section>
@@ -104,8 +104,8 @@ export default function HomePage() {
         <div className="grid gap-4 md:grid-cols-3">
           {CLASSES.map((c) => (
             <article key={c.name} className="overflow-hidden rounded-2xl border border-hairline bg-white">
-              <div className="relative aspect-[16/10]">
-                <Image src={c.img} alt={`${c.name} lesson`} fill sizes="(max-width: 768px) 100vw, 360px" className="object-cover" />
+              <div className="relative aspect-[4/5]">
+                <Image src={c.img} alt={c.alt} fill sizes="(max-width: 768px) 100vw, 360px" className="object-cover" />
               </div>
               <div className="p-4">
                 <h3 className="font-display text-lg font-semibold text-ink">{c.name}</h3>
