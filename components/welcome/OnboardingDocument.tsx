@@ -7,8 +7,8 @@ import { loadEnrolment, type Enrolment } from "@/lib/enrolment";
 import { printDoc } from "@/lib/print";
 
 const PLANS: Record<string, { name: string; amount: number | null }> = {
-  foundation: { name: "Foundation", amount: 10000 },
-  main: { name: "Main Musicphonetics Pathway", amount: 15000 },
+  foundation: { name: "Foundation Package", amount: 8000 },
+  main: { name: "Main Package", amount: 12000 },
   "directors-circle": { name: "Director's Circle", amount: null },
 };
 
@@ -74,8 +74,8 @@ export function OnboardingDocument() {
           <Field label="Programme" value={plan?.name || "Musicphonetics classes"} />
           <Field label="Instrument" value={instrument || "Confirmed on WhatsApp"} />
           <Field label="Current level" value={level || "Assessed in the first class"} />
-          <Field label="Classes" value="8 classes per month · 1 hour each" />
-          <Field label="Monthly fee" value={monthly ? `${inr(monthly)} / month` : "As confirmed by the office"} />
+          <Field label="Classes" value={planKey === "foundation" ? "8 classes · 1 hour each" : "8 classes per month · 1 hour each"} />
+          <Field label={planKey === "foundation" ? "Package fee" : "Monthly fee"} value={monthly ? (planKey === "foundation" ? `${inr(monthly)} (one-time)` : `${inr(monthly)} / month`) : "As confirmed by the office"} />
         </div>
 
         {/* Your schedule */}
@@ -84,7 +84,7 @@ export function OnboardingDocument() {
           <Field label="Preferred days" value={days || "Confirmed on WhatsApp"} />
           <Field label="Mode of classes" value={mode || "Confirmed on WhatsApp"} />
           <Field label="Start date" value={startDate ? prettyDate(startDate) : "Confirmed on WhatsApp"} />
-          <Field label="Cycle" value="8 classes, to be completed within 35 days of your start" />
+          <Field label="Cycle" value={planKey === "foundation" ? "8 classes, valid for 3 months from enrolment" : "8 classes, to be completed within 35 days of your start"} />
         </div>
 
         {/* Your teacher */}

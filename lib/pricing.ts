@@ -13,7 +13,7 @@ import { inr } from "./money";
 export type PlanKey = "foundation" | "main" | "directors";
 
 export const PROGRAM_PRICES: Record<PlanKey, number | null> = {
-  foundation: 10000,
+  foundation: 8000,
   main: 12000,
   directors: null, // Director's Circle, by consultation
 };
@@ -40,11 +40,11 @@ export function listPrice(plan: PlanKey): number | null {
 // still let families see the entry point so they can gauge fit. Single source
 // of truth for the hint, reused everywhere the Director's Circle is shown.
 // ---------------------------------------------------------------------------
-export const DIRECTORS_FEE_FROM = 2500;
+export const DIRECTORS_FEE_FROM = 2000;
 export const DIRECTORS_FEE_TO = 5000;
-/** e.g. shown as the price line: "From ₹2,500 / class" */
+/** e.g. shown as the price line: "₹2,000 onwards per class" */
 export const DIRECTORS_FEE_FROM_LABEL = "From ₹2,500 / class";
 /** compact one-liner used as a hint/subtext */
-export const DIRECTORS_FEE_HINT = "By consultation · from ₹2,500 per class (up to ₹5,000)";
+export const DIRECTORS_FEE_HINT = "By consultation · ₹2,000 onwards per class";
 /** a fuller sentence for cards/notes */
-export const DIRECTORS_FEE_NOTE = "Fees are set by a personal consultation, from ₹2,500 per class, up to ₹5,000.";
+export const DIRECTORS_FEE_NOTE = "Fees are set by a personal consultation, ₹2,000 onwards per class.";

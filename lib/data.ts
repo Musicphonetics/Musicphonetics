@@ -81,12 +81,10 @@ export const BRAND = {
 // Primary navigation
 // ---------------------------------------------------------------------------
 export const NAV_LINKS = [
-  { label: "Why us", href: "/#why" },
-  { label: "Packages", href: "/#packages" },
-  { label: "Teachers", href: "/#teachers" },
-  { label: "Performances", href: "/#stage" },
-  { label: "Reviews", href: "/#reviews" },
-  { label: "FAQ", href: "/#faq" },
+  { label: "Classes", href: "/#classes" },
+  { label: "Fees", href: "/#packages" },
+  { label: "Portal", href: "/#portal" },
+  { label: "What's next", href: "/#next" },
 ];
 
 // Trust line shown under the hero and elsewhere.
@@ -94,19 +92,10 @@ export const TRUST_LINE = `${BRAND.yearsExperience} years · ${BRAND.studentsTau
 
 // Simplified footer navigation per go-live spec.
 export const FOOTER_NAV = [
-  { label: "Home", href: "/" },
-  { label: "Programmes", href: "/#packages" },
-  { label: "Open Mic & Chai", href: "/open-mic" },
-  { label: "Student activation", href: "/activate" },
-  { label: "Curriculum", href: "/curriculum" },
-  { label: "Classes near you", href: "/music-classes" },
-  { label: "Standards", href: "/standards" },
-  { label: "South Delhi Centre", href: "/centre" },
-  { label: "Trust Centre", href: "/trust" },
-  { label: "Reviews", href: "/reviews" },
-  { label: "Teach With Us", href: "/teach-with-us" },
+  { label: "Classes", href: "/#classes" },
+  { label: "Fees", href: "/#packages" },
+  { label: "Enquire", href: "/enquire" },
   { label: "Contact", href: "/contact" },
-  { label: "Support", href: "/support" },
   { label: "Enrolment Agreement", href: "/enrolment-agreement" },
 ];
 

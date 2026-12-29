@@ -6,8 +6,7 @@ import { Logo } from "./Logo";
 import { NAV_LINKS } from "@/lib/data";
 import { cn } from "@/lib/utils";
 
-// The "Book an assessment" CTA opens the Trial Portal (no WhatsApp).
-const TRIAL = "/studio";
+const ENQUIRE = "/enquire";
 
 // Solid charcoal nav on every page. Right cluster is a quiet "Parent login" link + the action.
 export function Navbar() {
@@ -40,9 +39,9 @@ export function Navbar() {
 
         <div className="hidden items-center gap-5 lg:flex">
           <Link href="/parent/login" className="text-sm text-ivory/75 transition-colors hover:text-gold">Parent login</Link>
-          <Link href={TRIAL}
+          <Link href={ENQUIRE}
             className="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-charcoal transition hover:brightness-105">
-            Book an assessment
+            Enquire
           </Link>
         </div>
 
@@ -80,9 +79,9 @@ export function Navbar() {
             Parent login
           </Link>
           <div className="mt-3 px-1">
-            <Link href={TRIAL}
+            <Link href={ENQUIRE}
               className="flex w-full items-center justify-center rounded-md bg-gold px-4 py-3.5 text-base font-medium text-charcoal">
-              Book an assessment
+              Enquire
             </Link>
           </div>
         </div>

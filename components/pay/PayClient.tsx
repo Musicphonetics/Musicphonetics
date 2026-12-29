@@ -7,7 +7,7 @@ import { Stave } from "@/components/ui/Stave";
 import { InstrumentIcon } from "@/components/ui/InstrumentIcon";
 import { INSTRUMENTS, EXPERIENCE, MODES } from "@/lib/onboarding";
 import { WEEK_DAYS, saveEnrolment } from "@/lib/enrolment";
-import { computeProrata, SCHEDULE_POLICY, BILLING_POLICY, TERMS_AGREED } from "@/lib/policy";
+import { computeProrata, SCHEDULE_POLICY, BILLING_POLICY, TERMS_AGREED, FOUNDATION_SCHEDULE_POLICY, FOUNDATION_BILLING_POLICY, FOUNDATION_TERMS } from "@/lib/policy";
 import { loadRazorpay, createOrder, verifyPayment } from "@/lib/razorpay";
 import { getSupabase } from "@/lib/supabase/client";
 import { normalizeCode } from "@/lib/coupon";
@@ -19,8 +19,8 @@ import { cn } from "@/lib/utils";
 // the key SECRET never reaches this file.
 
 const PLAN_AMOUNTS: Record<string, { name: string; amount: number }> = {
-  foundation: { name: "Foundation", amount: 10000 },
-  main: { name: "Main Musicphonetics Pathway", amount: 15000 },
+  foundation: { name: "Foundation Package", amount: 8000 },
+  main: { name: "Main Package", amount: 12000 },
   "directors-circle": { name: "Director's Circle", amount: 0 }, // by consultation, no fixed fee
 };
 
@@ -34,7 +34,9 @@ export function PayClient() {
   const planKey = (params.get("plan") || "").toLowerCase();
   const plan = PLAN_AMOUNTS[planKey];
   const amtParam = Math.round(Number(params.get("amt") || ""));
-  const listMonthly = Number.isFinite(amtParam) && amtParam > 0 ? amtParam : plan?.amount ?? 0;
+  // A plan with a set price always uses it, so older links cannot show a stale amount.
+  const listMonthly = plan?.amount || (Number.isFinite(amtParam) && amtParam > 0 ? amtParam : 0);
+  const isFoundation = planKey === "foundation";
   const planName = plan?.name ?? "Musicphonetics classes";
 
   // The enrolment form - the same details we capture in "Start now", now tied
@@ -90,12 +92,12 @@ export function PayClient() {
 
   // Pro-rata plan for the chosen start date.
   const pr = useMemo(
-    () => (monthly > 0 ? computeProrata(monthly, new Date(startDate + "T00:00:00")) : null),
-    [monthly, startDate]
+    () => (monthly > 0 && !isFoundation ? computeProrata(monthly, new Date(startDate + "T00:00:00")) : null),
+    [monthly, startDate, isFoundation]
   );
   // Starting on the 1st or 2nd = effectively a full month; avoid odd rounding.
   const prorated = pr ? pr.day > 2 : false;
-  const payNow = pr ? (prorated ? pr.firstPayment : monthly) : 0;
+  const payNow = isFoundation ? monthly : pr ? (prorated ? pr.firstPayment : monthly) : 0;
 
   const phoneOk = /^[6-9]\d{9}$/.test(phone.replace(/\D/g, ""));
   const emailOk = !email.trim() || /^\S+@\S+\.\S+$/.test(email.trim());
@@ -244,13 +246,13 @@ export function PayClient() {
         {planKey === "directors-circle" && (
           <p className="mt-1 text-sm text-paper/70">
             <span className="rounded-full bg-gold/15 px-2 py-0.5 text-xs font-semibold text-gold">By consultation</span>
-            <span className="ml-2">from <b className="text-paper">₹2,500</b> per class (up to ₹5,000)</span>
+            <span className="ml-2">from <b className="text-paper">₹2,000</b> per class</span>
           </p>
         )}
         {monthly > 0 && (
           <p className="mt-1 text-sm text-paper/70">
             {discountPct > 0 && <span className="mr-2 text-paper/40 line-through">{inr(listMonthly)}</span>}
-            <b className="text-paper">{inr(monthly)}</b> / month · 8 classes · one hour each
+            <b className="text-paper">{inr(monthly)}</b> {isFoundation ? "· 8 classes · valid for 3 months" : "/ month · 8 classes · one hour each"}
             {discountPct > 0 && <span className="ml-2 rounded-full bg-gold/20 px-2 py-0.5 text-xs font-semibold text-gold">{discountPct}% off</span>}
           </p>
         )}
@@ -358,6 +360,12 @@ export function PayClient() {
         </Group>
 
         {/* The pro-rata plan, explained */}
+        {isFoundation && (
+          <div className="mt-7 rounded-2xl border border-gold/30 bg-gold/[0.05] p-5">
+            <p className="text-xs font-semibold uppercase tracking-wide text-gold">Your fee</p>
+            <PlanRow tag="Pay now to enrol" amount={inr(payNow)} detail="One payment for 8 classes, valid for 3 months from enrolment. After that, the Main Package is ₹12,000 for 8 classes, only if you confirm it." highlight />
+          </div>
+        )}
         {pr && monthly > 0 && (
           <div className="mt-7 rounded-2xl border border-gold/30 bg-gold/[0.05] p-5">
             <p className="text-xs font-semibold uppercase tracking-wide text-gold">Your fee plan</p>
@@ -426,24 +434,26 @@ export function PayClient() {
 
         {/* Class schedule, explained */}
         <TermsBlock title="How your classes work">
-          {SCHEDULE_POLICY.map((s) => <TermsLine key={s}>{s}</TermsLine>)}
+          {(isFoundation ? FOUNDATION_SCHEDULE_POLICY : SCHEDULE_POLICY).map((s) => <TermsLine key={s}>{s}</TermsLine>)}
         </TermsBlock>
 
         {/* Fees & billing, explained */}
         <TermsBlock title="Fees and billing">
-          {BILLING_POLICY.map((s) => <TermsLine key={s}>{s}</TermsLine>)}
+          {(isFoundation ? FOUNDATION_BILLING_POLICY : BILLING_POLICY).map((s) => <TermsLine key={s}>{s}</TermsLine>)}
         </TermsBlock>
 
         {/* The agreement terms */}
         <TermsBlock title="What you're agreeing to">
-          {TERMS_AGREED.map((t) => <TermsLine key={t}>{t}</TermsLine>)}
+          {(isFoundation ? FOUNDATION_TERMS : TERMS_AGREED).map((t) => <TermsLine key={t}>{t}</TermsLine>)}
         </TermsBlock>
 
         {/* Refunds & withdrawal */}
         <div className="mt-4 rounded-2xl border border-white/12 bg-white/[0.03] p-5">
           <p className="text-xs font-semibold uppercase tracking-wide text-paper/60">Refunds and withdrawal</p>
           <p className="mt-2.5 text-sm leading-relaxed text-paper/80">
-            Fees are billed monthly and in advance. A missed class is rescheduled where possible, subject to teacher availability. To pause or withdraw, tell us before your next billing date and we will stop the next cycle. Completed months are non refundable. There are no hidden charges, and all fees are billed only in the Musicphonetics name through a secure gateway.
+            {isFoundation
+              ? "This is a one-time payment and nothing renews automatically. A missed class is rescheduled where possible, subject to teacher availability. Refunds follow the published Refund & Payment Standard."
+              : "Fees are billed monthly and in advance. A missed class is rescheduled where possible, subject to teacher availability. To pause or withdraw, tell us before your next billing date and we will stop the next cycle. Completed months are non refundable. There are no hidden charges, and all fees are billed only in the Musicphonetics name through a secure gateway."}
           </p>
           <p className="mt-3 text-xs text-paper/55">
             Full documents:{" "}

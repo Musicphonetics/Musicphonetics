@@ -9,7 +9,7 @@ type Row = any;
 const card = "rounded-2xl border border-hairline bg-white p-5 shadow-card";
 const inp = "w-full rounded-xl border border-hairline bg-white px-4 py-3 text-ink placeholder:text-ink/40 focus:border-ink focus-visible:outline-2 focus-visible:outline-gold focus:outline-none";
 const PATHS = ["Foundation", "Main Pathway", "Director's Circle"];
-const MONTHLY: Record<string, string> = { Foundation: "₹10,000 / month", "Main Pathway": "₹15,000 / month", "Director's Circle": "From ₹2,500 / class" };
+const MONTHLY: Record<string, string> = { Foundation: "₹8,000 · 8 classes (3 months)", "Main Pathway": "₹12,000 · 8 classes", "Director's Circle": "₹2,000 onwards per class" };
 
 const STAGE_LABEL: Record<string, string> = {
   booked: "Booked", pre_assessed: "Profile done", trial_scheduled: "Trial booked",
@@ -200,7 +200,7 @@ function Detail({ id, teachers, onBack }: { id: string; teachers: Row[]; onBack:
             <label className="block"><span className="mb-1.5 block text-sm font-semibold text-ink">Starting instrument</span><input className={inp} value={instrument} onChange={(e) => setInstrument(e.target.value)} placeholder="e.g. Acoustic Guitar 38–40 inch" /></label>
             <label className="block"><span className="mb-1.5 block text-sm font-semibold text-ink">Class frequency</span><input className={inp} value={frequency} onChange={(e) => setFrequency(e.target.value)} placeholder="e.g. 2 classes / week" /></label>
             <label className="block"><span className="mb-1.5 block text-sm font-semibold text-ink">Suggested start</span><input className={inp} value={startWindow} onChange={(e) => setStartWindow(e.target.value)} /></label>
-            <label className="block"><span className="mb-1.5 block text-sm font-semibold text-ink">Monthly fee (shown to family)</span><input className={inp} value={monthly} onChange={(e) => setMonthly(e.target.value)} placeholder="₹10,000 / month" /></label>
+            <label className="block"><span className="mb-1.5 block text-sm font-semibold text-ink">Monthly fee (shown to family)</span><input className={inp} value={monthly} onChange={(e) => setMonthly(e.target.value)} placeholder="₹12,000 · 8 classes" /></label>
           </div>
           {msg && <p className="text-sm text-red-600">{msg}</p>}
           <button onClick={publish} disabled={busy} className="w-full rounded-full bg-ink py-3.5 text-base font-semibold text-paper disabled:opacity-60">
@@ -223,7 +223,7 @@ function Detail({ id, teachers, onBack }: { id: string; teachers: Row[]; onBack:
               <Sel label="Class mode" value={classMode} set={setClassMode} options={["Home", "Online", "Centre"]} />
               <label className="block"><span className="mb-1.5 block text-sm font-semibold text-ink">Classes / month</span><input className={inp} inputMode="numeric" value={perMonth} onChange={(e) => setPerMonth(e.target.value.replace(/\D/g, ""))} /></label>
               <label className="block"><span className="mb-1.5 block text-sm font-semibold text-ink">Start date</span><input className={inp} type="date" value={startDate} onChange={(e) => setStartDate(e.target.value)} /></label>
-              <label className="block"><span className="mb-1.5 block text-sm font-semibold text-ink">Monthly fee</span><input className={inp} value={monthly} onChange={(e) => setMonthly(e.target.value)} placeholder="₹10,000 / month" /></label>
+              <label className="block"><span className="mb-1.5 block text-sm font-semibold text-ink">Monthly fee</span><input className={inp} value={monthly} onChange={(e) => setMonthly(e.target.value)} placeholder="₹12,000 · 8 classes" /></label>
             </div>
             {!row.assigned_teacher_id && <p className="mt-3 text-sm text-red-600">Assign a teacher above before enrolling.</p>}
             {enrolMsg && <p className="mt-3 text-sm text-red-600">{enrolMsg}</p>}

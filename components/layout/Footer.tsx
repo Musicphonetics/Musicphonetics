@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/Button";
 import {
   BRAND,
   FOOTER_NAV,
-  AREAS_SERVED,
   INSTAGRAM_HANDLE,
   INSTAGRAM_URL,
 } from "@/lib/data";
@@ -23,7 +22,7 @@ export function Footer() {
   return (
     <footer className="bg-ink text-paper">
       <div className="container-mp py-16">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
+        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr]">
           {/* Brand */}
           <div>
             <Logo invert />
@@ -32,8 +31,8 @@ export function Footer() {
             </p>
             <p className="mt-2 text-sm text-paper/60">Founded in India.</p>
             <div className="mt-6">
-              <Button href="/studio" variant="light" size="md">
-                Book a Free Trial
+              <Button href="/enquire" variant="light" size="md">
+                Enquire now
               </Button>
             </div>
 
@@ -73,19 +72,6 @@ export function Footer() {
             </ul>
           </nav>
 
-          {/* Areas */}
-          <div>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
-              Where we teach
-            </h3>
-            <ul className="mt-4 space-y-2">
-              {AREAS_SERVED.map((area) => (
-                <li key={area} className="text-sm text-paper/75">
-                  {area}
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
 
         <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-paper/55 sm:flex-row sm:items-center sm:justify-between">

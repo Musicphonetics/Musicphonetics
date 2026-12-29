@@ -36,6 +36,25 @@ export const TERMS_AGREED: string[] = [
   "Respectful conduct and a safe learning environment are expected at all times.",
 ];
 
+// Foundation Package: a one-time introductory package.
+export const FOUNDATION_SCHEDULE_POLICY: string[] = [
+  "8 classes, valid for 3 months from enrolment.",
+  "Only for beginners and fresh learners.",
+  "After the 3-month foundation period, the next package is the Main Package at ₹12,000 for 8 classes, if you confirm it.",
+];
+export const FOUNDATION_BILLING_POLICY: string[] = [
+  "One payment for the Foundation Package. Nothing renews or is charged automatically.",
+  "Payments are made only through the official Musicphonetics secure payment link.",
+];
+export const FOUNDATION_TERMS: string[] = [
+  "Fees are paid only through the official Musicphonetics secure payment link.",
+  "8 classes, to be taken within 3 months of enrolment.",
+  "Rescheduling is allowed with advance notice, subject to teacher availability.",
+  "The final teacher, slot and start are confirmed by the Musicphonetics office.",
+  "Refunds follow the published Refund & Payment Standard.",
+  "Respectful conduct and a safe learning environment are expected at all times.",
+];
+
 export interface Prorata {
   monthly: number;
   daysInMonth: number;

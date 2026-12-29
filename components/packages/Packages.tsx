@@ -36,15 +36,12 @@ export function Packages() {
         ))}
       </div>
 
-      <h3 className="mt-10 font-display text-xl font-semibold text-ink">The Musicphonetics learning experience</h3>
-      <dl className="mt-4 grid gap-4 sm:grid-cols-2">
+      <h3 className="mt-8 font-semibold text-ink">The learning experience</h3>
+      <ul className="mt-3 grid gap-2 text-[0.92rem] text-ink/75 sm:grid-cols-2 lg:grid-cols-3">
         {LEARNING_BENEFITS.map((b) => (
-          <div key={b.title} className="rounded-2xl border border-hairline bg-white p-4">
-            <dt className="font-semibold text-ink">{b.title}</dt>
-            <dd className="mt-1 text-[0.92rem] leading-relaxed text-ink/70">{b.text}</dd>
-          </div>
+          <li key={b.title}><strong className="text-ink">{b.title}:</strong> {b.text}</li>
         ))}
-      </dl>
+      </ul>
       <p className="mt-3 text-sm text-ink/60">{BENEFITS_NOTE}</p>
     </>
   );
