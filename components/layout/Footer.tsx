@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
-import { Button } from "@/components/ui/Button";
 import {
   BRAND,
   FOOTER_NAV,
@@ -20,34 +19,28 @@ function InstagramIcon({ className }: { className?: string }) {
 
 export function Footer() {
   return (
-    <footer className="bg-ink text-paper">
-      <div className="container-mp py-16">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr]">
+    <footer className="bg-navy text-warm">
+      <div className="container-mp py-10 lg:py-14">
+        <div className="grid gap-8 md:grid-cols-[1.4fr_1fr]">
           {/* Brand */}
           <div>
             <Logo invert />
-            <p className="mt-4 max-w-xs font-display text-lg text-paper/90">
+            <p className="mt-4 max-w-xs font-display text-lg text-warm/90">
               {BRAND.tagline}
             </p>
-            <p className="mt-2 text-sm text-paper/60">Founded in India.</p>
-            <div className="mt-6">
-              <Button href="/enquire" variant="light" size="md">
-                Enquire now
-              </Button>
-            </div>
-
+            <p className="mt-2 text-sm text-warm/60">Founded in India.</p>
             {/* Follow along */}
-            <div className="mt-8">
-              <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+            <div className="mt-5">
+              <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
                 Follow along
               </h3>
               <a
                 href={INSTAGRAM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-3 inline-flex items-center gap-2.5 rounded-full border border-white/15 px-4 py-2 text-sm text-paper/85 transition-colors hover:border-gold/60 hover:text-paper"
+                className="mt-3 inline-flex items-center gap-2.5 rounded-full border border-white/15 px-4 py-2 text-sm text-warm/85 transition-colors hover:border-champagne/60 hover:text-warm"
               >
-                <InstagramIcon className="text-gold" />
+                <InstagramIcon className="text-champagne" />
                 @{INSTAGRAM_HANDLE}
               </a>
             </div>
@@ -55,18 +48,18 @@ export function Footer() {
 
           {/* Explore */}
           <nav aria-label="Footer">
-            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+            <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
               Explore
             </h3>
-            <ul className="mt-4 space-y-3">
+            <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-1">
               {FOOTER_NAV.map((link) => (
                 <li key={link.href}>
-                  <Link
+                  <a
                     href={link.href}
-                    className="text-sm text-paper/75 transition-colors hover:text-paper"
+                    className="inline-block py-1.5 text-sm text-warm/75 transition-colors hover:text-warm"
                   >
                     {link.label}
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -74,18 +67,18 @@ export function Footer() {
 
         </div>
 
-        <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-paper/55 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col gap-4 border-t border-white/10 pt-6 text-sm text-warm/55 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} {BRAND.name}. {BRAND.tagline}
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <Link href="/standards" className="hover:text-paper">Standards</Link>
-            <Link href="/centre" className="hover:text-paper">Centre</Link>
-            <Link href="/standards/privacy-policy" className="hover:text-paper">Privacy</Link>
-            <Link href="/standards/terms-conditions" className="hover:text-paper">Terms</Link>
-            <span className="text-paper/25">·</span>
-            <Link href="/parent/login" className="hover:text-paper">Parent login</Link>
-            <Link href="/teacher/login" className="hover:text-paper">Teacher login</Link>
+            <Link href="/standards" className="hover:text-warm">Standards</Link>
+            <Link href="/centre" className="hover:text-warm">Centre</Link>
+            <Link href="/standards/privacy-policy" className="hover:text-warm">Privacy</Link>
+            <Link href="/standards/terms-conditions" className="hover:text-warm">Terms</Link>
+            <span className="text-warm/25">·</span>
+            <Link href="/parent/login" className="hover:text-warm">Parent login</Link>
+            <Link href="/teacher/login" className="hover:text-warm">Teacher login</Link>
           </div>
         </div>
       </div>

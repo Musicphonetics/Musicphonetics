@@ -329,7 +329,7 @@ export const PACKAGES: Package[] = LEARNING_PACKAGES.map((p) => ({
   tagline: p.who,
   priceFrom: p.price,
   unit: p.per,
-  bullets: p.notice ? [...p.points, p.notice] : p.points,
+  bullets: [...p.points, ...p.more, ...(p.notice ? [p.notice] : [])],
   featured: p.featured,
   premium: p.id === "directors",
 }));

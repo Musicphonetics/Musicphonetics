@@ -34,7 +34,14 @@ const config: Config = {
         onyx: "#1C212C",
         "onyx-1": "#161A23",
         "onyx-2": "#252C3A",
+        // Public website (2027 landing). Portals keep the tokens above.
+        navy: "#101827",
+        champagne: "#D6B675",
+        "champagne-ink": "#7F6430",
+        warm: "#F8F6F0",
+        coal: "#252932",
       },
+      borderRadius: { mp: "10px" },
       borderColor: {
         hairline: "rgba(22,27,38,.14)",
       },

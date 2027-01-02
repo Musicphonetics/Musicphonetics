@@ -442,3 +442,22 @@ html.offer-ended .offer-after { display: revert !important; }
 @media (max-width: 1023px) { body:has([data-stickycta]) { padding-bottom: calc(4.6rem + env(safe-area-inset-bottom)); } }
 .mp-scroll-x { scrollbar-width: none; }
 .mp-scroll-x::-webkit-scrollbar { display: none; }
+
+/* Landing page motion. All of it is switched off for reduced-motion users. */
+.mp-collapse { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows 0.3s ease, visibility 0.3s; }
+.mp-collapse[data-open="true"] { grid-template-rows: 1fr; visibility: visible; }
+.mp-collapse > div { min-height: 0; overflow: hidden; }
+.will-reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.will-reveal.is-in { opacity: 1; transform: none; }
+.mp-fade { animation: mp-fade 0.35s ease-out; }
+@keyframes mp-fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+dialog.mp-sheet[open] { animation: mp-sheet 0.3s ease-out; }
+@keyframes mp-sheet { from { opacity: 0; transform: translateY(48px); } to { opacity: 1; transform: none; } }
+.mp-tick circle, .mp-tick path { stroke-dasharray: 170; animation: mp-draw 0.8s ease-out both; }
+@keyframes mp-draw { from { stroke-dashoffset: 170; } to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .mp-collapse, .will-reveal { transition: none; }
+  .mp-fade, dialog.mp-sheet[open], .mp-tick circle, .mp-tick path { animation: none; }
+}
+/* The sheet heading is not needed once the enquiry has been sent. */
+.mp-sheet:has([role="status"]) .mp-sheet-title { visibility: hidden; }

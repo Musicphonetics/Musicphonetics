@@ -8,26 +8,19 @@ Status: IN PROGRESS. On branch `claude/marketing-redesign-2027` (preview only), 
 - Page: `app/(site)/page.tsx`; enquiry form: `components/landing/EnquiryForm.tsx`
 
 ## Photographs
-Upload to `public/images/site/` (.webp, .jpg, .jpeg or .png, lower-case names), then redeploy.
+The page uses existing photographs now. To replace one, upload to `public/images/site/` (.webp, .jpg, .jpeg or .png, lower-case names) and redeploy.
 
-| File name | Use | Size |
-|---|---|---|
-| 01-hero | Hero: teacher with a child | 1600×2000 (4:5) |
-| 01-hero-mobile (optional) | Hero on phones | 1600×1200 (4:3) |
-| 02-practice | Child practising at home | 1600×2000 (4:5) |
-| 03-portal-screen | Screenshot inside the large phone frame | 1170×2532 |
-| 04a-portal-attendance | Portal screenshot | 1170×2532 |
-| 04b-portal-history | Portal screenshot | 1170×2532 |
-| 04c-portal-progress | Portal screenshot | 1170×2532 |
-| 04d-portal-fees | Portal screenshot | 1170×2532 |
-| 05-performance | Stage performance | 2400×1350 (16:9) |
-| 05-performance-mobile (optional) | Stage, phones | 1600×2000 (4:5) |
-| 06-community | Students, teachers, audience | 2400×1200 (2:1) |
-| 07-founder | Founder portrait (current photo used until then) | 1200×1500 (4:5) |
+| File name | Use | Size | Shown until then |
+|---|---|---|---|
+| 01-hero | Opening photograph | 1600×2000 (4:5) | images/classes/ukulele.webp |
+| 05-performance | "Sitting in the audience" | 1600×2000 (4:5) | images/moments/openmic-audience.webp |
+| 07-founder | Founder portrait | 1200×1500 (4:5) | founder.webp |
 
-Portal screenshots must use a demo student or have every real name, number and amount hidden.
+Instrument photos in the hero selector come from `images/home/` and `images/classes/keys-duet.webp` (see `components/landing/Hero.tsx`).
+The Parent Portal is a built-in demonstration with sample data (`components/landing/PortalShowcase.tsx`).
 
 ## Before going live
+- Confirm parental consent for the photographs that show children (safeguarding policy requires it).
 - Approve the offer and its terms.
 - Confirm existing families are happy with "45 minutes" in portal and enrolment wording.
 - Test one real enquiry on the preview or live site and see it arrive in Owner → Leads.
