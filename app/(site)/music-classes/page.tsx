@@ -12,7 +12,7 @@ import { SITE_URL, breadcrumbJsonLd } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Music Classes in Delhi NCR | Home & Online",
   description:
-    "Structured, faculty-led music classes across Delhi NCR. Delhi Cantt, South Delhi, Gurugram, Noida, Faridabad, Ghaziabad and Central Delhi. Guitar, piano, vocals and more, at home or online. Book a free trial.",
+    "Structured, faculty-led music classes across Delhi NCR. Delhi Cantt, South Delhi, Gurugram, Noida, Faridabad, Ghaziabad and Central Delhi. Guitar, piano, vocals and more, at home or online. Free trial lesson with a ₹499 one-time consultation fee.",
   alternates: { canonical: "/music-classes" },
 };
 
@@ -43,7 +43,7 @@ export default function MusicClassesHub() {
         intro="A verified teacher, a structured method, and progress you can actually follow, wherever you are in Delhi NCR. Choose your area to begin."
       >
         <div className="flex flex-col gap-3 sm:flex-row">
-          <Button href="/studio" variant="primary" size="lg">Book a free trial</Button>
+          <Button href="/studio" variant="primary" size="lg">Book Your Consultation — ₹499</Button>
           <Button href={whatsappTrialLink()} external variant="secondary" size="lg">Enquire on WhatsApp</Button>
         </div>
       </PageHero>

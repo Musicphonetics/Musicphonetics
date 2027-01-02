@@ -28,7 +28,7 @@ const FAQ = [
   },
   {
     q: "How do classes work?",
-    a: "One-to-one, 8 classes a month, at home, online, or at our South Delhi centre - with monthly progress reports. Everything starts with a free trial.",
+    a: "One-to-one, 8 classes a month, at home, online, or at our South Delhi centre - with monthly progress reports. Everything starts with a free trial lesson, with a ₹499 one-time consultation fee.",
   },
 ];
 

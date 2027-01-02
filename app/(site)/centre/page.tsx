@@ -11,7 +11,7 @@ import { whatsappLink, phoneLink, PHONE_DISPLAY } from "@/lib/data";
 export const metadata: Metadata = {
   title: "South Delhi Centre",
   description:
-    "Our flagship Musicphonetics centre in South Delhi - faculty-led in-person classes, ensembles, a performance stage, and exam preparation. Book a free trial.",
+    "Our flagship Musicphonetics centre in South Delhi - faculty-led in-person classes, ensembles, a performance stage, and exam preparation. Free trial lesson with a ₹499 one-time consultation fee.",
 };
 
 const CENTRE_TEXT =
@@ -63,7 +63,7 @@ export default function CentrePage() {
             <Reveal delay={230}>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <Button href="/studio" variant="light" size="lg">
-                  Book a free trial
+                  Book Your Consultation — ₹499
                 </Button>
                 <Button
                   href={phoneLink}
@@ -77,7 +77,7 @@ export default function CentrePage() {
             </Reveal>
             <Reveal delay={300}>
               <p className="mt-6 text-sm text-paper/60">
-                Free trial, no commitment - we reply immediately.
+                Trial lesson included at no additional cost. ₹499 one-time consultation fee.
               </p>
             </Reveal>
           </div>
@@ -120,7 +120,7 @@ export default function CentrePage() {
               </p>
               <div className="mt-7">
                 <Button href={whatsappLink(CENTRE_TEXT)} external variant="primary" size="lg">
-                  Book a free trial
+                  Book Your Consultation — ₹499
                 </Button>
               </div>
             </div>
@@ -144,7 +144,7 @@ export default function CentrePage() {
 
       <FinalCTA
         headline="Visit our South Delhi centre."
-        text="Book a free trial at the centre, at home, or online - we'll match a teacher and confirm your plan."
+        text="Book your consultation at the centre, at home, or online - we'll match a teacher and confirm your plan."
       />
     </>
   );

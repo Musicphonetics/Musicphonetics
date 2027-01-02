@@ -81,7 +81,7 @@ export default function PreviewPage() {
                       </li>
                     ))}
                   </ul>
-                  <Link href="/studio" className="mt-5 block rounded-full bg-gold px-6 py-3.5 text-center text-sm font-bold text-ink transition hover:bg-[#f0d783]">Book a free trial →</Link>
+                  <Link href="/studio" className="mt-5 block rounded-full bg-gold px-6 py-3.5 text-center text-sm font-bold text-ink transition hover:bg-[#f0d783]">Book Your Consultation — ₹499</Link>
                 </div>
               </div>
             ))}
@@ -108,7 +108,7 @@ export default function PreviewPage() {
             ))}
           </DeckCarousel>
         </div>
-        <Link href="/studio" data-reveal data-delay="5" className="mx-auto mt-7 block w-full max-w-xs rounded-full bg-gold px-8 py-4 text-base font-bold text-ink transition hover:bg-[#f0d783]">Book a free trial →</Link>
+        <Link href="/studio" data-reveal data-delay="5" className="mx-auto mt-7 block w-full max-w-xs rounded-full bg-gold px-8 py-4 text-base font-bold text-ink transition hover:bg-[#f0d783]">Book Your Consultation — ₹499</Link>
       </DeckSlide>
     </SlideDeck>
   );

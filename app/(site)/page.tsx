@@ -12,7 +12,7 @@ import { Faq } from "@/components/landing/Faq";
 import { Motion } from "@/components/landing/Motion";
 import { ReviewGallery } from "@/components/landing/ReviewGallery";
 import { StickyCTA } from "@/components/landing/StickyCTA";
-import { CAMPAIGN, CAMPAIGN_END_MS, offerIsLive } from "@/lib/campaign";
+import { CAMPAIGN, CAMPAIGN_END_MS, CONSULTATION, offerIsLive } from "@/lib/campaign";
 import { CLASS_MINUTES } from "@/lib/packages";
 import { SITE_IMAGES } from "@/lib/site-images";
 import { PHONE_DISPLAY, whatsappLink } from "@/lib/data";
@@ -100,17 +100,18 @@ export default function HomePage() {
             <div className="rounded-[8px] border border-champagne/45 px-5 py-7 sm:px-10 sm:py-10">
               <p className={`${kicker} text-center text-champagne`}>The January 2027 offer</p>
               <h2 id="offer-title" className="mt-2 text-center font-display text-[1.6rem] font-semibold leading-tight sm:text-[2.2rem]">New Year. New Skill. New Possibilities.</h2>
-              <p className="mt-5 flex items-baseline justify-center gap-3">
-                <span className="font-display text-[3.6rem] font-semibold leading-none text-champagne">{inr(CAMPAIGN.introPrice)}</span>
-                <s className="text-lg text-warm/60"><span className="sr-only">Regular price </span>{inr(CAMPAIGN.regularPrice)}</s>
+              <p className="mt-5 text-center font-display text-[1.9rem] font-semibold uppercase leading-tight tracking-wide sm:text-[2.3rem]">Free trial lesson</p>
+              <p className="mt-3 flex flex-wrap items-baseline justify-center gap-x-3">
+                <span className="font-display text-[3.6rem] font-semibold leading-none text-champagne">{inr(CONSULTATION.fee)}</span>
+                <span className="text-[0.95rem] font-semibold text-warm/85">one-time consultation fee</span>
               </p>
               <ul className="mx-auto mt-6 max-w-md space-y-2.5 text-[0.95rem]">
-                {["One-to-one introductory lesson", "Musical ability assessment", "Instrument and learning pathway guidance", "Parent consultation"].map((x) => (
+                {CONSULTATION.includes.map((x) => (
                   <li key={x} className="flex gap-3"><Icon name="check" className="mt-0.5 h-4 w-4 shrink-0 text-champagne" />{x}</li>
                 ))}
               </ul>
-              <p className="mt-6 rounded-mp bg-champagne/10 px-4 py-3 text-center text-[0.92rem] font-semibold text-champagne">Your {inr(CAMPAIGN.introPrice)} is adjusted against your first enrolment fee.</p>
-              <Link href="/enquire?programme=intro" className={`${button} mt-4 bg-champagne text-navy`}>Claim January Offer</Link>
+              <p className="mt-6 rounded-mp bg-champagne/10 px-4 py-3 text-center text-[0.92rem] font-semibold text-champagne">{CONSULTATION.included}</p>
+              <Link href="/enquire?programme=intro" className={`${button} mt-4 bg-champagne text-navy`}>{CONSULTATION.cta}</Link>
               <p className="mt-3 text-center text-[0.76rem] leading-relaxed text-warm/65">Valid until {CAMPAIGN.endsLabel}. {CAMPAIGN.eligibility} {CAMPAIGN.stacking} Nothing is charged on this website.</p>
             </div>
           </div>
@@ -204,9 +205,13 @@ export default function HomePage() {
           <h2 data-reveal="" className={h2}>Imagine where you could be musically by December 2027.</h2>
           <p className="mt-3 text-warm/75">Every musician starts with a first lesson.</p>
           <div className="mt-6 flex flex-col justify-center gap-2.5 sm:flex-row">
-            <Link href="/enquire?programme=intro" className={`${button} bg-champagne text-navy`}>Book Your Introductory Session</Link>
+            <Link href="/enquire?programme=intro" className={`${button} bg-champagne text-navy`}>
+              <span className="offer-only">{CONSULTATION.cta}</span>
+              <span className="offer-after">Book Your Consultation</span>
+            </Link>
             <a href={whatsappLink("Hi Musicphonetics, I would like to speak to your team.")} target="_blank" rel="noopener noreferrer" className={`${button} border border-white/30`}>Speak to Our Team</a>
           </div>
+          <p className="offer-only mt-3 text-sm font-semibold text-champagne">{CONSULTATION.included}</p>
           <p className="mt-5 text-sm text-warm/70">WhatsApp {PHONE_DISPLAY} · musicphonetics.com</p>
         </div>
       </section>

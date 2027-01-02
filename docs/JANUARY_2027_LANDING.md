@@ -3,7 +3,8 @@
 Status: IN PROGRESS. On branch `claude/marketing-redesign-2027` (preview only), awaiting owner review.
 
 ## Where to change things
-- Offer price, dates, terms, on/off: `lib/campaign.ts`
+- Consultation fee and what it includes (the trial lesson is free), campaign dates, on/off: `lib/campaign.ts`. The fee is also written out on older pages (centre, curriculum, music-classes, start, studio, pay) and in the assistant knowledge.
+- The homepage offer wording hides after 31 January 2027; the older pages do not.
 - Programmes and public fees: `lib/packages.ts`
 - Page: `app/(site)/page.tsx`; enquiry form: `components/landing/EnquiryForm.tsx`
 
@@ -12,7 +13,7 @@ The page uses existing photographs now. To replace one, upload to `public/images
 
 | File name | Use | Size | Shown until then |
 |---|---|---|---|
-| 01-hero | Opening photograph | 1600×2000 (4:5) | images/classes/ukulele.webp |
+| 01-hero | Opening photograph | 1600×2000 (4:5) | images/classes/ukulele.webp (01-hero is now uploaded) |
 | 05-performance | "Sitting in the audience" | 1600×2000 (4:5) | images/moments/openmic-audience.webp |
 | 07-founder | Founder portrait | 1200×1500 (4:5) | founder.webp |
 

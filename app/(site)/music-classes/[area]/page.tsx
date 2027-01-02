@@ -19,7 +19,7 @@ export function generateMetadata({ params }: { params: { area: string } }): Meta
   const area = getArea(params.area);
   if (!area) return {};
   const title = `Music Classes in ${area.name} | Home & Online`;
-  const description = `Structured, faculty-led music classes in ${area.name}. Guitar, piano, keyboard, vocals and more, at home or online. Verified teachers, a personalised plan and monthly reports. Book a free trial.`;
+  const description = `Structured, faculty-led music classes in ${area.name}. Guitar, piano, keyboard, vocals and more, at home or online. Verified teachers, a personalised plan and monthly reports. Free trial lesson with a ₹499 one-time consultation fee.`;
   return {
     title,
     description,
@@ -95,7 +95,7 @@ export default function AreaPage({ params }: { params: { area: string } }) {
         intro={area.lead}
       >
         <div className="flex flex-col gap-3 sm:flex-row">
-          <Button href="/studio" variant="primary" size="lg">Book a free trial</Button>
+          <Button href="/studio" variant="primary" size="lg">Book Your Consultation — ₹499</Button>
           <Button href={whatsappTrialLink()} external variant="secondary" size="lg">Enquire on WhatsApp</Button>
         </div>
       </PageHero>
@@ -197,7 +197,7 @@ export default function AreaPage({ params }: { params: { area: string } }) {
               </div>
               <div className="rounded-xl border border-hairline bg-mist p-5 text-sm leading-relaxed text-ink/70">
                 <p className="font-semibold text-ink">Home, online or studio</p>
-                <p className="mt-1">Classes at your home across Delhi Cantt, live online anywhere, or in person at our Parade Road studio. Free trial, no commitment. We usually confirm a teacher the same day.</p>
+                <p className="mt-1">Classes at your home across Delhi Cantt, live online anywhere, or in person at our Parade Road studio. Free trial lesson, ₹499 one-time consultation fee. We usually confirm a teacher the same day.</p>
               </div>
             </div>
           </div>
@@ -205,7 +205,7 @@ export default function AreaPage({ params }: { params: { area: string } }) {
       )}
 
       <FinalCTA
-        headline={`Start music classes in ${area.name} with one free trial.`}
+        headline={`Start music classes in ${area.name} with a free trial lesson.`}
         text="Tell us the instrument and who it is for. We will match a verified teacher and confirm your slot, usually the same day."
       />
     </>

@@ -77,7 +77,7 @@ export function ExperienceDeck() {
             </div>
 
             <div data-reveal className="mt-5">
-              <Link href="/studio" className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold px-8 py-3.5 text-base font-bold text-ink shadow-[0_18px_45px_-14px_rgba(201,162,39,0.8)] transition hover:bg-[#f0d783] sm:w-auto">Book a free trial →</Link>
+              <Link href="/studio" className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gold px-8 py-3.5 text-base font-bold text-ink shadow-[0_18px_45px_-14px_rgba(201,162,39,0.8)] transition hover:bg-[#f0d783] sm:w-auto">Book Your Consultation — ₹499</Link>
             </div>
 
             {/* what we teach */}
@@ -144,7 +144,7 @@ export function ExperienceDeck() {
         <h2 data-reveal className="mt-3 font-display text-[2.1rem] font-black leading-[1.08] text-paper sm:text-5xl">Four steps. One musician.</h2>
         <div className="mt-8 grid grid-cols-2 gap-3">
           {[
-            { n: "01", t: "Discover", d: "A free trial + your personalised plan." },
+            { n: "01", t: "Discover", d: "A free trial lesson, a ₹499 one-time consultation fee and your personalised plan." },
             { n: "02", t: "Match", d: "Your mentor, chosen and confirmed." },
             { n: "03", t: "Grow", d: "Structured classes, tracked every week." },
             { n: "04", t: "Perform", d: "Open mics, showcases, exams." },
@@ -221,7 +221,7 @@ export function ExperienceDeck() {
                       </li>
                     ))}
                   </ul>
-                  <Link href="/studio" className="mt-5 block rounded-full bg-gold px-6 py-3.5 text-center text-sm font-bold text-ink transition hover:bg-[#f0d783]">Book a free trial →</Link>
+                  <Link href="/studio" className="mt-5 block rounded-full bg-gold px-6 py-3.5 text-center text-sm font-bold text-ink transition hover:bg-[#f0d783]">Book Your Consultation — ₹499</Link>
                 </div>
               </div>
             ))}
@@ -233,9 +233,9 @@ export function ExperienceDeck() {
       <Frame image="/gallery/02-openmic.jpg" justify="center" className="text-center">
         <p data-reveal className={eyebrow}>Your first note is waiting</p>
         <h2 data-reveal className="mt-4 font-display text-[2.7rem] font-black leading-[1.03] text-paper sm:text-6xl">Begin your<br /><span className="text-gold">music story.</span></h2>
-        <p data-reveal className="mx-auto mt-4 max-w-sm text-[15px] leading-relaxed text-paper/80">Your first class is free. No card, no obligation, just you and your instrument.</p>
+        <p data-reveal className="mx-auto mt-4 max-w-sm text-[15px] leading-relaxed text-paper/80">Your trial lesson is free. There is a ₹499 one-time consultation fee.</p>
         <div data-reveal className="mt-7">
-          <Link href="/studio" className="rounded-full bg-gold px-9 py-4 text-base font-bold text-ink transition hover:bg-[#f0d783]">Book my free trial →</Link>
+          <Link href="/studio" className="rounded-full bg-gold px-9 py-4 text-base font-bold text-ink transition hover:bg-[#f0d783]">Book Your Consultation — ₹499</Link>
         </div>
       </Frame>
     </ChapterDeck>

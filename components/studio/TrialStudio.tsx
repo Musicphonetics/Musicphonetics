@@ -342,7 +342,7 @@ function Reveal(props: {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-center text-xs font-semibold text-gold">🎁 Your first class is 100% free.</p>
+              <p className="mt-4 text-center text-xs font-semibold text-gold">🎁 Your trial lesson is free. ₹499 one-time consultation fee.</p>
             </div>
           </div>
         )}
@@ -351,7 +351,7 @@ function Reveal(props: {
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-gold">🎉 One last step</p>
             <h2 className="mt-2 font-display text-3xl font-black leading-tight text-paper">Ready, {first}?</h2>
-            <p className="mt-2 text-sm text-paper/75">Save your journey and lock your <b className="text-paper">free trial</b>. No card, no obligation.</p>
+            <p className="mt-2 text-sm text-paper/75">Save your journey and lock your <b className="text-paper">free trial lesson</b>. ₹499 one-time consultation fee.</p>
             <div className="mt-5 space-y-3">
               <input autoFocus className={INP} inputMode="email" placeholder="Email (your portal login)" value={email} onChange={(e) => setEmail(e.target.value)} />
               <input className={INP} inputMode="tel" placeholder="Phone / WhatsApp number" value={phone} onChange={(e) => setPhone(e.target.value)} />
@@ -367,7 +367,7 @@ function Reveal(props: {
         {step === 0 && cta("See your song →", next)}
         {step === 1 && cta("See your roadmap →", next)}
         {step === 2 && cta("See where you begin →", next)}
-        {step === 3 && cta("Book my free trial →", next)}
+        {step === 3 && cta("Book consultation — ₹499 →", next)}
         {step === 4 && cta(busy ? "Saving…" : "Create my profile →", trySave)}
       </div>
     </div>

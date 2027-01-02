@@ -32,7 +32,7 @@ export default function CurriculumPage() {
         intro="Four structured levels, one method - the same for every student, aligned to Trinity, ABRSM, and Rockschool where wanted."
       >
         <Button href="/studio" variant="primary" size="lg">
-          Book a free trial
+          Book Your Consultation — ₹499
         </Button>
       </PageHero>
 
@@ -63,7 +63,7 @@ export default function CurriculumPage() {
       </Section>
 
       <FinalCTA
-        headline="Start the path with one free trial."
+        headline="Start the path with a free trial lesson."
         text="Tell us the instrument and goal - we'll place your child at the right level."
       />
     </>

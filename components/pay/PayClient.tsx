@@ -123,7 +123,7 @@ export function PayClient() {
           preferred_program: planName,
           coupon_code: couponCode ?? undefined,
           message: intent === "trial"
-            ? `Requested a FREE TRIAL for ${planName}. Preferred start ${startDate}.`
+            ? `Requested a consultation (₹499) and FREE TRIAL for ${planName}. Preferred start ${startDate}.`
             : `Enrolment (paying) for ${planName}. Preferred start ${startDate}.`,
           source: "website",
           landing_page: "/pay",
@@ -400,7 +400,7 @@ export function PayClient() {
           {detailsReady && <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>}
         </button>
         <p className="mt-2 text-center text-xs text-paper/50">
-          {detailsReady ? "Next you’ll see the terms and your price, then choose a free trial or to enrol." : "Name, a valid mobile number and an instrument are needed."}
+          {detailsReady ? "Next you’ll see the terms and your price, then choose a consultation (₹499, trial lesson free) or to enrol." : "Name, a valid mobile number and an instrument are needed."}
         </p>
         </>
         )}
@@ -419,7 +419,7 @@ export function PayClient() {
           <SummaryItem label="Start date" value={prettyDate(startDate)} />
           {payNow > 0
             ? <SummaryItem label="Fee if you enrol now" value={inr(payNow)} highlight />
-            : <SummaryItem label="Free trial" value="No payment to enquire" highlight />}
+            : <SummaryItem label="Free trial lesson" value="₹499 one-time consultation fee" highlight />}
         </div>
 
         <h2 className="mt-7 font-display text-xl font-semibold text-paper">The terms, in full</h2>
@@ -475,9 +475,9 @@ export function PayClient() {
           <button type="button" onClick={bookTrial} disabled={!detailsReady || leadBusy}
             className={cn("inline-flex min-h-[54px] w-full items-center justify-center gap-2 rounded-full px-6 text-base font-semibold transition-all active:scale-[0.99]",
               detailsReady && !leadBusy ? "bg-gold text-ink shadow-card hover:bg-deep-gold" : "cursor-not-allowed bg-white/10 text-paper/40")}>
-            {leadBusy ? "Sending your request…" : "Book a free trial, no payment"}
+            {leadBusy ? "Sending your request…" : "Book Your Consultation — ₹499"}
           </button>
-          <p className="text-center text-xs text-paper/55">Just submit, we’ll contact you to schedule it. No card, no fees to enquire.</p>
+          <p className="text-center text-xs text-paper/55">Trial lesson included at no additional cost. Nothing is charged on this page.</p>
 
           {payNow > 0 && (
             <>
@@ -514,20 +514,20 @@ export function PayClient() {
 
 function TrialDone({ name, planName, instrument, phone }: { name: string; planName: string; instrument: string; phone: string }) {
   const first = name.trim().split(" ")[0] || "there";
-  const wa = whatsappLink(`Hi Musicphonetics, I just requested a free trial for ${instrument || planName}${name ? ` (${name})` : ""}. Looking forward to hearing about the next step.`);
+  const wa = whatsappLink(`Hi Musicphonetics, I just requested a consultation and free trial lesson for ${instrument || planName}${name ? ` (${name})` : ""}. Looking forward to hearing about the next step.`);
   return (
     <div className="mx-auto w-full max-w-lg">
       <div className="rounded-3xl border border-white/12 bg-white/[0.05] p-7 text-center shadow-card-hover backdrop-blur-md sm:p-9">
         <div className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-gold/15 text-gold">
           <svg viewBox="0 0 24 24" className="h-8 w-8" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12l4 4 10-10" /></svg>
         </div>
-        <h1 className="mt-6 font-display text-2xl font-semibold text-paper sm:text-3xl">Your free trial request is in, {first}!</h1>
+        <h1 className="mt-6 font-display text-2xl font-semibold text-paper sm:text-3xl">Your request is in, {first}!</h1>
         <p className="mt-3 text-sm leading-relaxed text-paper/70">
           We’ve received your details for <b className="text-paper/90">{instrument || planName}</b>. Our team will reach out shortly to
-          confirm a teacher and schedule your <b className="text-paper/90">free trial class</b>, no payment needed.
+          confirm a teacher and schedule your <b className="text-paper/90">free trial lesson</b>. The ₹499 one-time consultation fee covers your assessment and guidance.
         </p>
         <div className="mt-5 rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-left text-sm text-paper/75">
-          <p><span className="text-paper/50">What happens next:</span> we match a teacher to your goals, then message you on WhatsApp{phone ? ` at +91 ${phone}` : ""} to lock a time. You only pay once you’re happy after the trial.</p>
+          <p><span className="text-paper/50">What happens next:</span> we match a teacher to your goals, then message you on WhatsApp{phone ? ` at +91 ${phone}` : ""} to lock a time. Programme fees start only if you choose to enrol.</p>
         </div>
         <a href={wa} target="_blank" rel="noopener noreferrer"
           className="mt-6 inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-full bg-gold px-6 text-base font-semibold text-ink shadow-card hover:bg-deep-gold">

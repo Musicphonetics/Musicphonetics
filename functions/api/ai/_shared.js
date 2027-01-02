@@ -41,8 +41,10 @@ secure gateway. 8 classes are to be completed within 35 days of the cycle start.
 where possible, subject to teacher availability. To pause/withdraw, tell the
 office before the next billing date. Completed months are non-refundable.
 
-TRIALS & CONTACT: families can book a FREE trial (no payment) via the website
-form; the team matches a teacher and schedules it. Exam pathway: Trinity-
+TRIALS & CONTACT: the trial lesson is FREE. There is a ₹499 ONE-TIME consultation
+fee covering musical ability assessment, personalised guidance and learning
+pathway recommendations (not recurring, not an enrolment credit). Families can
+book via the website form; the team matches a teacher and schedules it. Exam pathway: Trinity-
 recognised graded preparation. Support is on WhatsApp and the parent portal.
 `.trim();
 

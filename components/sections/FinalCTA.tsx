@@ -26,7 +26,7 @@ export function FinalCTA({
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <Magnetic>
               <Button href="/studio" variant="light" size="lg">
-                Book a Trial
+                Book Your Consultation — ₹499
               </Button>
             </Magnetic>
             <Magnetic>
@@ -42,7 +42,7 @@ export function FinalCTA({
             </Magnetic>
           </div>
           <p className="mt-5 text-sm text-paper/70">
-            Free trial, no commitment - we reply immediately.
+            Trial lesson included at no additional cost. ₹499 one-time consultation fee. We reply immediately.
           </p>
         </div>
       </Reveal>

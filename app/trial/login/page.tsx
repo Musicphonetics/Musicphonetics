@@ -90,7 +90,7 @@ function TrialLoginInner() {
         </form>
 
         <p className="mt-6 text-center text-xs text-paper/45">
-          Haven&rsquo;t booked yet? <a href="/studio" className="text-gold/90 hover:text-gold">Book your free trial →</a>
+          Haven&rsquo;t booked yet? <a href="/studio" className="text-gold/90 hover:text-gold">Book your consultation (₹499, trial lesson free) →</a>
         </p>
       </div>
     </div>

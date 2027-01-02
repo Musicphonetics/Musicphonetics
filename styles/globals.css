@@ -461,3 +461,12 @@ dialog.mp-sheet[open] { animation: mp-sheet 0.3s ease-out; }
 }
 /* The sheet heading is not needed once the enquiry has been sent. */
 .mp-sheet:has([role="status"]) .mp-sheet-title { visibility: hidden; }
+
+/* Short phones: keep the whole hero photograph and bring the button up. */
+@media (max-width: 1023px) and (max-height: 700px) {
+  .hero-copy { padding-top: 0.6rem; }
+  .hero-title { font-size: 1.75rem; }
+  .hero-sub { margin-top: 0.4rem; font-size: 0.9rem; }
+  .hero-chips { order: 1; margin-top: 0.75rem; }
+  .hero-copy > :last-child { order: 2; }
+}
