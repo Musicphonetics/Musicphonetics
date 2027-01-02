@@ -3,7 +3,7 @@
 _Single source of truth for progress across sessions. Keep concise. Updated: 2026-10-28._
 
 ## Marketing: January 2027 landing page (owner request)
-IN PROGRESS on `claude/marketing-redesign-2027`, preview only; owner approval required before production. No database, auth or payment-amount changes. Details: `docs/JANUARY_2027_LANDING.md`.
+PUBLISHED 2027-01-02. Deployed to production on the owner's instruction, with phone-layout and dead-link fixes across the portals. No database, auth or payment-amount changes. NEEDS VERIFICATION: live visual check and one real enquiry. Details: `docs/JANUARY_2027_LANDING.md`.
 
 ## Execution model
 
