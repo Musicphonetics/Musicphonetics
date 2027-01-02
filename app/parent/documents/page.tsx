@@ -54,16 +54,21 @@ export default function ParentDocuments() {
             <div>
               <p className="mb-2 mt-4 text-xs font-semibold uppercase tracking-wide text-ink/55">Shared with you</p>
               <div className="space-y-2.5">
-                {studentDocs.map((d) => (
-                  <a key={d.id} href={d.document_url || d.internal_route || "#"} target={d.document_url ? "_blank" : undefined} rel="noopener noreferrer"
+                {studentDocs.map((d) => {
+                  // Only a document with somewhere to go becomes a link.
+                  const to = d.document_url || d.internal_route;
+                  const Row = to ? "a" : "div";
+                  return (
+                  <Row key={d.id} {...(to ? { href: to, target: d.document_url ? "_blank" : undefined, rel: "noopener noreferrer" } : {})}
                     className="flex items-center justify-between rounded-2xl border border-hairline bg-white p-4">
                     <div className="min-w-0">
                       <p className="truncate text-sm font-semibold text-ink">{d.title}</p>
                       <p className="text-xs text-ink/60">{DOC_LABEL[d.type] || "Document"} · {when(d.created_at)}</p>
                     </div>
-                    <span className="shrink-0 text-sm font-semibold text-[#7A5E0F]">Open →</span>
-                  </a>
-                ))}
+                    {to && <span className="shrink-0 text-sm font-semibold text-[#7A5E0F]">Open →</span>}
+                  </Row>
+                  );
+                })}
               </div>
             </div>
           )}

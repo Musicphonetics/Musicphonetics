@@ -222,14 +222,14 @@ export function PortalShell({
       {(title || headerRight || true) && (
         <header className={cn("sticky top-0 z-30 border-b px-4 py-3 backdrop-blur lg:hidden", t.head)}>
           <div className="mx-auto flex max-w-md items-center justify-between gap-3">
-            <div className="flex items-center gap-2.5">
+            <div className="flex min-w-0 items-center gap-2.5">
               <Logo />
-              <span className="leading-tight">
+              <span className="min-w-0 leading-tight">
                 <span className={cn("block font-display text-sm font-semibold", t.brand)}>{title || "Musicphonetics"}</span>
                 {subtitle && <span className={cn("block text-[0.6rem] font-semibold uppercase tracking-[0.18em]", t.eyebrow)}>{subtitle}</span>}
               </span>
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex shrink-0 items-center gap-2">
               <NotificationBell tone={t.bell} allHref={role === "parent" ? "/parent/notifications" : undefined} />
               {headerRight}
             </div>

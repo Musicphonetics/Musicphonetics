@@ -68,7 +68,7 @@ export default function OwnerTeacherProfiles() {
         {published.length === 0 ? (
           <p className="mt-3 text-sm text-ink/55">No published teacher profiles yet.</p>
         ) : (
-          <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {published.map((p) => (
               <Link key={p.id} href={`/faculty?id=${p.slug}`} target="_blank" className="flex items-center gap-3 rounded-2xl border border-hairline bg-white p-4 hover:border-ink/30">
                 <span className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-xl bg-mist text-lg">

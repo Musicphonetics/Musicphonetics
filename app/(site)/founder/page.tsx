@@ -203,13 +203,13 @@ export default function FounderPage() {
               <p className="mt-1 text-sm text-ink/60">{FOUNDER.role}</p>
             </div>
             <div className="flex flex-wrap gap-3">
-              {FOUNDER_SOCIALS.map((s) => (
+              {FOUNDER_SOCIALS.filter((s) => s.href !== "#").map((s) => (
                 <a
                   key={s.label}
                   href={s.href}
                   target={s.href.startsWith("http") ? "_blank" : undefined}
                   rel={s.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                  className="rounded-xl border border-hairline bg-white px-4 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-ink"
+                  className="max-w-full break-all rounded-xl border border-hairline bg-white px-4 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-ink"
                 >
                   {s.label}
                   <span className="ml-2 font-normal text-ink/45">{s.handle}</span>

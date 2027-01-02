@@ -24,9 +24,9 @@ export function FamilySwitcher({
     <div className="relative">
       <button type="button" onClick={() => setOpen((v) => !v)}
         className="flex items-center gap-2 rounded-full border border-hairline bg-white py-1 pl-1 pr-2.5 transition-colors hover:border-ink/30"
-        aria-haspopup="true" aria-expanded={open}>
+        aria-haspopup="true" aria-expanded={open} aria-label={current ? `Viewing ${first(current.name)}` : "Account"}>
         <span className="grid h-8 w-8 place-items-center rounded-full border border-gold/40 bg-gold/15 font-display text-sm font-bold text-[#7A5E0F]">{current ? initial(current.name) : "👤"}</span>
-        <span className="max-w-[7rem] truncate text-sm font-semibold text-ink">{current ? first(current.name) : "Account"}</span>
+        <span className="hidden max-w-[7rem] truncate text-sm font-semibold text-ink min-[360px]:inline">{current ? first(current.name) : "Account"}</span>
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="text-ink/50"><path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
       </button>
 

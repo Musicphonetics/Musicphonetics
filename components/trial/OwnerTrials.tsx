@@ -40,10 +40,10 @@ export function OwnerTrials() {
   return (
     <div>
       <p className="mb-4 text-sm text-ink/60">{rows.length} trial{rows.length === 1 ? "" : "s"} in the funnel. Assign a teacher, review the assessment, and publish the family&rsquo;s recommendation.</p>
-      <div className="overflow-hidden rounded-2xl border border-hairline bg-white shadow-card">
+      <div className="overflow-x-auto rounded-2xl border border-hairline bg-white shadow-card">
         <table className="w-full text-sm">
           <thead className="bg-paper text-left text-xs uppercase text-ink/50">
-            <tr><th className="p-3">Student</th><th className="p-3">Trial</th><th className="p-3">Stage</th><th className="p-3">Rating</th><th className="p-3"></th></tr>
+            <tr><th className="p-3">Student</th><th className="p-3">Trial</th><th className="p-3">Stage</th><th className="hidden p-3 sm:table-cell">Rating</th><th className="p-3"></th></tr>
           </thead>
           <tbody>
             {rows.map((r) => (
@@ -51,8 +51,8 @@ export function OwnerTrials() {
                 <td className="p-3"><div className="font-semibold text-ink">{r.student_name || "-"}</div><div className="text-xs text-ink/50">{r.instrument}{r.school ? ` · ${r.school}` : ""}</div></td>
                 <td className="p-3 text-ink/70">{r.trial_datetime ? new Date(r.trial_datetime).toLocaleDateString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : "-"}</td>
                 <td className="p-3"><span className="rounded-full bg-gold/12 px-2.5 py-1 text-xs font-semibold text-[#7A5E0F]">{STAGE_LABEL[r.stage] || r.stage}</span></td>
-                <td className="p-3">{r.trial_rating ? "★".repeat(r.trial_rating) : "-"}</td>
-                <td className="p-3 text-right"><button onClick={() => setOpen(r.id)} className="rounded-full bg-ink px-4 py-1.5 text-xs font-semibold text-paper">Open</button></td>
+                <td className="hidden p-3 sm:table-cell">{r.trial_rating ? "★".repeat(r.trial_rating) : "-"}</td>
+                <td className="p-2 text-right sm:p-3"><button onClick={() => setOpen(r.id)} className="rounded-full bg-ink px-4 py-1.5 text-xs font-semibold text-paper">Open</button></td>
               </tr>
             ))}
             {rows.length === 0 && <tr><td colSpan={5} className="p-6 text-center text-ink/50">No trials yet.</td></tr>}

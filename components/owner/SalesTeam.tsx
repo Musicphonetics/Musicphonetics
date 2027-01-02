@@ -72,7 +72,7 @@ export function SalesTeam() {
         <div className="mt-4 divide-y divide-hairline">
           {rows.map((r) => (
             <div key={r.id} className="flex items-center justify-between gap-2 py-2.5 text-sm">
-              <div><span className="font-medium text-ink">{r.full_name || "-"}</span> <span className="text-ink/50">· {r.email}</span></div>
+              <div className="min-w-0 break-words"><span className="font-medium text-ink">{r.full_name || "-"}</span> <span className="text-ink/50">· {r.email}</span></div>
               <span className="rounded-full bg-forest/12 px-2.5 py-1 text-[11px] font-semibold text-forest">{r.role}</span>
             </div>
           ))}

@@ -85,7 +85,7 @@ export const FOUNDER_STORY: StoryChapter[] = [
 // TODO(content): replace placeholder URLs with the founder's real profiles.
 export const FOUNDER_SOCIALS = [
   { label: "LinkedIn", href: "#", handle: "Professional profile" },
-  { label: "Instagram", href: "#", handle: "@musicphonetics" },
+  { label: "Instagram", href: "https://instagram.com/musicphonetics", handle: "@musicphonetics" },
   { label: "Email", href: "mailto:guitaristabhishek07@gmail.com", handle: "guitaristabhishek07@gmail.com" },
   { label: "Founder Website", href: "#", handle: "abhishekkumar.in" },
 ];

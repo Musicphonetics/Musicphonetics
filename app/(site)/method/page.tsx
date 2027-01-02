@@ -23,7 +23,7 @@ export default function MethodPage() {
         title="A pathway, not a playlist of songs."
         intro="A structured, faculty-led approach that takes a learner from first sound to confident musician - at a pace that respects them."
       >
-        <Button href="/#plans" variant="primary" size="lg">
+        <Button href="/#programmes" variant="primary" size="lg">
           See learning paths
         </Button>
       </PageHero>

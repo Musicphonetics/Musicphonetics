@@ -41,7 +41,7 @@ export default function OwnerStatistics() {
             these charts become a real map of your market, schools, localities, ages, instruments and the families you serve.
           </p>
 
-          <div className="grid gap-4 lg:grid-cols-2">
+          <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
             <Panel title="Gender" buckets={stats.gender} total={stats.total} />
             <Panel title="Age groups" buckets={stats.ageBands} total={stats.total} />
             <Panel title="Program" buckets={stats.plans} total={stats.total} />

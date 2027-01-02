@@ -168,7 +168,7 @@ export default function TeacherSchedule() {
           <section>
             {/* See a single student's whole run of classes at a glance. */}
             <div className="mb-3 flex items-center gap-2">
-              <select value={filterStudent} onChange={(e) => setFilterStudent(e.target.value)} className={INP + " flex-1"}>
+              <select value={filterStudent} onChange={(e) => setFilterStudent(e.target.value)} className={INP + " min-w-0 flex-1"}>
                 <option value="">All students ({sched.length} class{sched.length === 1 ? "" : "es"})</option>
                 {students.map((s) => {
                   const n = sched.filter((c) => c.student_id === s.student_id).length;
