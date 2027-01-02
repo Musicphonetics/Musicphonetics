@@ -29,10 +29,10 @@ method, and every class is tracked. Progress is deliberate and long-term — rea
 musicianship, not random song copying.
 
 PACKAGES & PRICING:
-- Foundation Package — ₹8,000 a month, 8 classes a month (two a week, one hour
+- Foundation Package — ₹8,000 a month, 8 classes a month (two a week, 45 minutes
   each). Beginners only. This price is for the first 3 months, after which the
   student moves to the Main Package.
-- Main Package — ₹12,000 a month, 8 classes a month (two a week, one hour each).
+- Main Package — ₹12,000 a month, 8 classes a month (two a week, 45 minutes each).
 - Learn with the Directors — ₹2,000 onwards per class (no confirmed upper
   price). Personal sessions directly with the Directors.
 

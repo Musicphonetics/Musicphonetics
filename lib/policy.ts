@@ -9,7 +9,7 @@ export const GRACE_WEEKS = 1;         // 35 days = 4 teaching weeks + 1 week gra
 
 // The class-schedule rules a student agrees to at enrolment.
 export const SCHEDULE_POLICY: string[] = [
-  "Each month you receive 8 classes, two a week, one hour each.",
+  "Each month you receive 8 classes, two a week, 45 minutes each.",
   "All 8 classes must be completed within 35 days (5 weeks) of your cycle start date.",
   "The 35 days already include a 1-week extension over the usual 4 teaching weeks.",
   "8 classes cannot be stretched across two months - the cycle is 35 days, not 60.",

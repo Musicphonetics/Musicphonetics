@@ -81,11 +81,10 @@ export const BRAND = {
 // Primary navigation
 // ---------------------------------------------------------------------------
 export const NAV_LINKS = [
-  { label: "Classes", href: "/#classes" },
-  { label: "Fees", href: "/#packages" },
-  { label: "Portal", href: "/#portal" },
+  { label: "Programmes", href: "/#programmes" },
+  { label: "Parent Portal", href: "/#portal" },
   { label: "Reviews", href: "/#reviews" },
-  { label: "What's next", href: "/#next" },
+  { label: "Fees", href: "/#fees" },
 ];
 
 // Trust line shown under the hero and elsewhere.
@@ -93,8 +92,8 @@ export const TRUST_LINE = `${BRAND.yearsExperience} years · ${BRAND.studentsTau
 
 // Simplified footer navigation per go-live spec.
 export const FOOTER_NAV = [
-  { label: "Classes", href: "/#classes" },
-  { label: "Fees", href: "/#packages" },
+  { label: "Programmes", href: "/#programmes" },
+  { label: "Fees", href: "/#fees" },
   { label: "Reviews", href: "/#reviews" },
   { label: "Enquire", href: "/enquire" },
   { label: "Contact", href: "/contact" },
@@ -372,7 +371,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     q: "How many classes are included in one cycle?",
-    a: "The Foundation and Main Packages give 8 classes a month, twice a week. The Foundation price of ₹8,000 a month is for beginners for the first three months, after which you move to the Main Package at ₹12,000 a month. Classes with the Directors are priced per class.",
+    a: "Foundation and Main Pathway give 8 classes of 45 minutes a month, two a week. The Foundation price of ₹8,000 a month is for beginners for the first three months, after which you move to the Main Pathway at ₹12,000 a month. The Directors Programme is priced per class.",
   },
   {
     q: "How do parents track progress?",

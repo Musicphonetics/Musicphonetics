@@ -251,7 +251,7 @@ export function PayClient() {
         {monthly > 0 && (
           <p className="mt-1 text-sm text-paper/70">
             {discountPct > 0 && <span className="mr-2 text-paper/40 line-through">{inr(listMonthly)}</span>}
-            <b className="text-paper">{inr(monthly)}</b> / month · 8 classes · one hour each
+            <b className="text-paper">{inr(monthly)}</b> / month · 8 classes · 45 minutes each
             {discountPct > 0 && <span className="ml-2 rounded-full bg-gold/20 px-2 py-0.5 text-xs font-semibold text-gold">{discountPct}% off</span>}
           </p>
         )}

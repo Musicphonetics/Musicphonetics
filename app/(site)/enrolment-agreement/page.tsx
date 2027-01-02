@@ -167,7 +167,7 @@ export default function EnrolmentAgreementPage() {
           Ready to begin?{" "}
           <Link href="/activate" className="font-semibold text-[#7A5E0F] underline underline-offset-4">Activate your student account</Link>{" "}
           or{" "}
-          <Link href="/#packages" className="font-semibold text-[#7A5E0F] underline underline-offset-4">see the packages</Link>.
+          <Link href="/#fees" className="font-semibold text-[#7A5E0F] underline underline-offset-4">see the packages</Link>.
         </p>
       </div>
     </div>

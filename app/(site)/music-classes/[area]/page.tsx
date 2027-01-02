@@ -149,7 +149,7 @@ export default function AreaPage({ params }: { params: { area: string } }) {
             </div>
           ))}
         </div>
-        <p className="mt-6"><Link href="/#packages" className="font-semibold text-[#7A5E0F]">See the packages</Link></p>
+        <p className="mt-6"><Link href="/#fees" className="font-semibold text-[#7A5E0F]">See the packages</Link></p>
       </Section>
 
       {/* Why us */}

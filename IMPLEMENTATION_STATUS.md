@@ -2,6 +2,9 @@
 
 _Single source of truth for progress across sessions. Keep concise. Updated: 2026-10-28._
 
+## Marketing: January 2027 landing page (owner request)
+IN PROGRESS on `claude/marketing-redesign-2027`, preview only; owner approval required before production. No database, auth or payment-amount changes. Details: `docs/JANUARY_2027_LANDING.md`.
+
 ## Execution model
 
 As of 2026-10-28 the owner moved to **Execution Model v2** (batched, autonomous — see `docs/IMPLEMENTATION_ROADMAP.md`). Work proceeds in large coherent batches (B1–B10), continuing through the roadmap and reporting at milestones/blockers. Security + data-preservation rules unchanged; student/musician accounts stay gated. **Hard environment limit:** this container has no Supabase session, so authenticated data flows + writes are **deploy-verified by the owner**; everything visual/structural is verified here.

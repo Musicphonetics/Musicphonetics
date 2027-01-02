@@ -27,7 +27,7 @@ export interface HomePackage {
   name: string;
   price: string | null;      // null → "By request", never a per-class price
   payAmount: number | null;  // ₹ for instant Cashfree enrolment; null → WhatsApp only
-  cadence: string | null;    // e.g. "8 classes / month · 1 hour each"
+  cadence: string | null;    // e.g. "8 classes / month · 45 minutes each"
   badge?: string;
   secondaryBadge?: string;
   tagline: string;
@@ -74,7 +74,7 @@ export const HOME_PACKAGES: HomePackage[] = [
     name: "Main Musicphonetics Pathway",
     price: "₹15,000",
     payAmount: 15000,
-    cadence: "8 classes / month · 1 hour each",
+    cadence: "8 classes / month · 45 minutes each",
     badge: "Most Recommended",
     secondaryBadge: "Main Pathway",
     tagline: "The full system, for real, lasting progress.",

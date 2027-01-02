@@ -26,7 +26,7 @@ const PLANS: Plan[] = [
     name: "The Foundation",
     line: "A calm, correct first start, exclusively for complete beginners.",
     fee: "₹10,000",
-    feeNote: "8 one-hour classes a month",
+    feeNote: "8 classes of 45 minutes a month",
     facts: [
       "Only for people starting from absolute zero.",
       "Correct technique, first chords and your first song.",
@@ -41,7 +41,7 @@ const PLANS: Plan[] = [
     line: "The full Musicphonetics system, for real and lasting progress.",
     fee: "₹12,000",
     strike: "₹15,000",
-    feeNote: "8 one-hour classes a month",
+    feeNote: "8 classes of 45 minutes a month",
     facts: [
       "Theory, ear training and real stage work.",
       "Trinity and graded exam prep when ready.",

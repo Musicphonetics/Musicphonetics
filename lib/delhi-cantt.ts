@@ -84,7 +84,7 @@ export const PACKAGES: Package[] = [
     priceSub: "per month · beginners only",
     bestFor: "Complete beginners only",
     features: [
-      "8 one-hour classes a month",
+      "8 classes of 45 minutes a month",
       "Only for those starting from zero",
       "Correct technique, first chords & first song",
       "Valid up to 4 months, then a clearance check",

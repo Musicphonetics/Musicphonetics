@@ -74,7 +74,7 @@ export function OnboardingDocument() {
           <Field label="Programme" value={plan?.name || "Musicphonetics classes"} />
           <Field label="Instrument" value={instrument || "Confirmed on WhatsApp"} />
           <Field label="Current level" value={level || "Assessed in the first class"} />
-          <Field label="Classes" value="8 classes per month, two a week · 1 hour each" />
+          <Field label="Classes" value="8 classes per month, two a week · 45 minutes each" />
           <Field label="Monthly fee" value={monthly ? `${inr(monthly)} / month${planKey === "foundation" ? " for 3 months, then ₹12,000" : ""}` : "As confirmed by the office"} />
         </div>
 

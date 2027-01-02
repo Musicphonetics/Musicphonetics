@@ -22,7 +22,7 @@ const BUILDING = [
   "A competency score — technique, rhythm, ear, theory, expression, performance",
   "A skill graph per instrument",
   "Adaptive practice plans",
-  "Practice intelligence from home recordings",
+  "Practice intelligence between classes",
   "Performance analysis",
   "A teacher intelligence roll-up",
   "Benchmarks across the network",

@@ -34,7 +34,7 @@ export const PROGRAMMES: Programme[] = [
     name: "Foundation",
     price: "₹10,000",
     payAmount: 10000,
-    cadence: "8 classes / month · 1 hour each",
+    cadence: "8 classes / month · 45 minutes each",
     heroImage: "/images/classes/keys-duet.webp",
     intro:
       "A calm, correct first start on your instrument, designed for absolute beginners who want to learn properly, without pressure.",
@@ -66,10 +66,10 @@ export const PROGRAMMES: Programme[] = [
     howItWorks: [
       { t: "A quick consultation", d: "We chat on WhatsApp to understand the student's age, goal and comfort level." },
       { t: "The right teacher, matched", d: "We assign a teacher who fits the learner, not whoever is free." },
-      { t: "8 one-hour classes a month", d: "At home, online, or at our South Delhi centre, you choose." },
+      { t: "8 classes of 45 minutes a month", d: "At home, online, or at our South Delhi centre, you choose." },
       { t: "Simple progress notes", d: "After classes, so you always know how things are going." },
     ],
-    duration: "8 classes per month · 1 hour each · billed monthly.",
+    duration: "8 classes per month · 45 minutes each · billed monthly.",
     format: "At home across Delhi NCR · Online anywhere · At our South Delhi centre.",
     whatToExpect: [
       { when: "Month 1", t: "Comfortable & confident", d: "Holding the instrument correctly, first notes and chords, steady hands." },
@@ -90,7 +90,7 @@ export const PROGRAMMES: Programme[] = [
     name: "Main Musicphonetics Pathway",
     price: "₹15,000",
     payAmount: 15000,
-    cadence: "8 classes / month · 1 hour each",
+    cadence: "8 classes / month · 45 minutes each",
     badge: "Most Recommended",
     heroImage: "/images/classes/duet.webp",
     intro:
@@ -123,10 +123,10 @@ export const PROGRAMMES: Programme[] = [
     howItWorks: [
       { t: "Consultation & assessment", d: "We understand the student's level and goals, then build a personalised plan." },
       { t: "A specialist teacher, matched", d: "Chosen for the student's instrument, level and ambition." },
-      { t: "8 structured one-hour classes a month", d: "Following the graded Musicphonetics curriculum and Trinity pathway." },
+      { t: "8 structured 45-minute classes a month", d: "Following the graded Musicphonetics curriculum and Trinity pathway." },
       { t: "Tracked, with oversight", d: "Class updates, progress notes and founder oversight, plus performance opportunities." },
     ],
-    duration: "8 classes per month · 1 hour each · billed monthly, ongoing.",
+    duration: "8 classes per month · 45 minutes each · billed monthly, ongoing.",
     format: "At home across Delhi NCR · Online anywhere · At our South Delhi centre.",
     whatToExpect: [
       { when: "Month 1", t: "Assessed & planned", d: "A personalised plan, technique corrected, theory foundation begun." },

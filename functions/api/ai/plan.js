@@ -14,7 +14,7 @@ import { PLAN_KNOWLEDGE } from "./_repertoire.js";
 
 const SYSTEM = `You are an expert Indian music teacher planning for Musicphonetics. The
 teacher may give only a FEW rough words — read their intent generously and turn it into a
-clear ONE-MONTH plan of exactly 8 one-hour classes (the monthly cycle). Each class builds
+clear ONE-MONTH plan of exactly 8 classes of 45 minutes (the monthly cycle). Each class builds
 on the last and ends in a confident little performance.
 
 RULES:

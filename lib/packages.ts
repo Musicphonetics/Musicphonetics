@@ -1,6 +1,7 @@
-// The three public learning packages. This is the one place to edit their
-// public prices and wording (homepage, enquiry form, area pages).
-// Payment amounts are set separately in the payment code.
+// The three programmes. One place to edit public prices and wording
+// (homepage, enquiry form, area pages). Payment amounts live in the payment code.
+
+export const CLASS_MINUTES = 45;
 
 export interface LearningPackage {
   id: "foundation" | "main" | "directors";
@@ -17,59 +18,60 @@ export interface LearningPackage {
 export const LEARNING_PACKAGES: LearningPackage[] = [
   {
     id: "foundation",
-    name: "Foundation Package",
-    who: "For beginners only",
+    name: "Foundation",
+    who: "For complete beginners",
     price: "₹8,000",
-    per: "a month, for the first 3 months",
+    per: "per month, first 3 months",
     points: [
-      "8 classes a month, twice a week",
-      "1 hour each class",
-      "Start from zero: holding the instrument, first notes, chords and rhythm",
-      "Get into the habit of practising regularly",
+      "8 one-to-one classes a month",
+      "Two classes a week",
+      `${CLASS_MINUTES} minutes per class`,
+      "Musical fundamentals",
+      "Instrument introduction",
+      "Rhythm and technique",
+      "Guided practice",
+      "Parent Portal access",
+      "Progress tracking",
     ],
-    notice: "₹8,000 is the price for your first 3 months. After that you move to the Main Package at ₹12,000 a month.",
-    cta: "Enquire about Foundation",
+    notice: "This price is for the first three months only. After that you move to the Main Pathway at ₹12,000 per month.",
+    cta: "Start Foundation",
   },
   {
     id: "main",
-    name: "Main Package",
-    who: "For students who know the basics",
+    name: "Main Pathway",
+    who: "For steady, structured progress",
     price: "₹12,000",
-    per: "a month",
+    per: "per month",
     points: [
-      "8 classes a month, twice a week",
-      "1 hour each class",
-      "Skills in the right order: technique, chords, scales, rhythm and reading music",
-      "Use what you learn: play full songs and practise every week",
-      "Keep getting better: harder pieces, playing by ear, music theory and confidence on stage",
-      "Join after Foundation, or directly after an assessment",
+      "8 one-to-one classes a month",
+      "Two classes a week",
+      `${CLASS_MINUTES} minutes per class`,
+      "Structured musical development",
+      "Technique and musicianship",
+      "Songs and repertoire",
+      "Music theory",
+      "Performance preparation",
+      "Parent Portal access",
+      "Progress tracking with AI-assisted reports",
+      "Open mic opportunities",
     ],
-    cta: "Enquire about Main",
+    cta: "Join Main Pathway",
     featured: true,
   },
   {
     id: "directors",
-    name: "Learn with the Directors of Musicphonetics",
-    who: "Learn from the people who run Musicphonetics",
-    price: "₹2,000 onwards",
-    per: "per class",
+    name: "Directors Programme",
+    who: "Learn directly with the Directors of Musicphonetics",
+    price: "₹2,000",
+    per: "per class onwards",
     points: [
-      "One-to-one classes with the Directors",
-      "Personal advice on what to work on next",
-      "Help with a particular goal, such as an exam or a performance",
-      "You pay for each class. Days and timings are arranged with you",
+      "Personalised mentorship",
+      "Advanced musical guidance",
+      "Individual learning strategy",
+      "Examination preparation",
+      "Performance coaching",
+      "Flexible scheduling, subject to availability",
     ],
-    cta: "Enquire with the Directors",
+    cta: "Learn with the Directors",
   },
 ];
-
-export const LEARNING_BENEFITS: { title: string; text: string }[] = [
-  { title: "Recorded classes", text: "Eight class recordings to revise and practise with." },
-  { title: "Student portal", text: "Your own login for the Musicphonetics student portal." },
-  { title: "Attendance records", text: "A sheet that shows the classes you have taken." },
-  { title: "AI-assisted progress tracking", text: "Technology helps track your progress and shows what needs more work." },
-  { title: "Progress reviews", text: "We check how you are doing and decide what to learn next." },
-  { title: "Open mics and performances", text: "Chances to perform, depending on dates and available places." },
-];
-
-export const BENEFITS_NOTE = "We will tell you exactly what is included before you join.";

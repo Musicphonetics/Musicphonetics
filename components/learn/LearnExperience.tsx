@@ -136,7 +136,7 @@ const FEES: Fee[] = [
     unit: "per month",
     tone: "gold",
     tag: "Beginners only",
-    points: ["8 one-hour classes a month", "Only for complete beginners", "Valid up to 4 months, then a clearance check"],
+    points: ["8 classes of 45 minutes a month", "Only for complete beginners", "Valid up to 4 months, then a clearance check"],
   },
   {
     name: "The Main Pathway",
@@ -164,7 +164,7 @@ const FEES: Fee[] = [
 ];
 
 const FAQS: { q: string; a: string }[] = [
-  { q: "How long is each class, and how often?", a: "Each class is one hour. Most students take 8 classes a month, usually two a week, at a fixed time that suits your family." },
+  { q: "How long is each class, and how often?", a: "Each class is 45 minutes. Most students take 8 classes a month, usually two a week, at a fixed time that suits your family." },
   { q: "Does the teacher come to our home?", a: "Yes. We teach at your home across Delhi NCR, live online, or at our South Delhi centre. You choose whatever is most convenient." },
   { q: "What age can start?", a: "Children from around 6 years, and adults of any age. It is never too early or too late to begin properly." },
   { q: "Do you prepare students for exams?", a: "Yes, where the student wants it. Our curriculum follows the Trinity, Rockschool and ABRSM pathways for graded exams." },
@@ -316,7 +316,7 @@ export function LearnExperience() {
           ))}
         </div>
         <div className="mx-auto mt-8 flex max-w-4xl flex-wrap justify-center gap-3 text-center text-sm text-ink/70">
-          <span className="rounded-full border border-hairline bg-white px-4 py-2">🕐 1 hour per class</span>
+          <span className="rounded-full border border-hairline bg-white px-4 py-2">🕐 45 minutes per class</span>
           <span className="rounded-full border border-hairline bg-white px-4 py-2">📅 8 classes a month</span>
           <span className="rounded-full border border-hairline bg-white px-4 py-2">🏠 Home · Online · Centre</span>
           <span className="rounded-full border border-hairline bg-white px-4 py-2">👤 Always one-to-one</span>

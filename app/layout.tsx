@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     template: "%s · Musicphonetics",
   },
   description:
-    "Structured, faculty-led music classes across Delhi NCR - guitar, piano, keyboard, vocals & more, at home or online. Book a free trial; we reply immediately.",
+    "Structured, faculty-led music classes across Delhi NCR - guitar, piano, keyboard, vocals & more, at home or online. Send an enquiry to get started.",
   alternates: { canonical: "/" },
   manifest: "/manifest.webmanifest",
   appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "Musicphonetics" },
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Music education, built like an institution.",
     description:
-      "Structured, faculty-led music classes across Delhi NCR - at home and online. Book a free trial, no commitment.",
+      "Structured, faculty-led music classes across Delhi NCR - at home and online. Send an enquiry to get started.",
     type: "website",
     siteName: "Musicphonetics",
     locale: "en_IN",

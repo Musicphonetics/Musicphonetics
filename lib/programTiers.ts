@@ -28,7 +28,7 @@ export const TIERS: Record<Tier["key"], Tier> = {
     forWhom: "Beginners and fresh learners only",
     note: "For beginners. ₹8,000 a month for the first 3 months, then you move to the Main Package at ₹12,000 a month.",
     points: [
-      "8 classes a month, twice a week",
+      "8 classes of 45 minutes a month, two a week",
       "Start from zero: first notes, chords and rhythm",
       "Get into the habit of practising",
     ],
@@ -42,7 +42,7 @@ export const TIERS: Record<Tier["key"], Tier> = {
     forWhom: "Continuing students, or direct entry after an assessment",
     note: "Skills taught in the right order, full songs, regular practice, and harder music as you improve.",
     points: [
-      "8 classes a month, twice a week",
+      "8 classes of 45 minutes a month, two a week",
       "Technique, chords, scales, rhythm and reading music",
       "Open mics and performance opportunities, subject to availability",
     ],

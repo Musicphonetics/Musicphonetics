@@ -433,3 +433,12 @@ html[data-deck] [data-panel] { scroll-snap-align: start; scroll-snap-stop: alway
 /* While the Student Portal takeover owns the viewport, hide the mobile sticky
    trial bar so the immersive reveal stays clean (PortalShowcase toggles this). */
 body.mp-portal-pinned [data-trialbar] { transform: translateY(120%) !important; }
+
+/* Campaign wording: swaps automatically when the offer ends (see lib/campaign). */
+.offer-after { display: none !important; }
+html.offer-ended .offer-only { display: none !important; }
+html.offer-ended .offer-after { display: revert !important; }
+/* Keep the phone action bar from covering the end of the page. */
+@media (max-width: 1023px) { body:has([data-stickycta]) { padding-bottom: calc(4.6rem + env(safe-area-inset-bottom)); } }
+.mp-scroll-x { scrollbar-width: none; }
+.mp-scroll-x::-webkit-scrollbar { display: none; }

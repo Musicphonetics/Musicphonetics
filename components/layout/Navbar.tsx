@@ -38,7 +38,7 @@ export function Navbar() {
         </ul>
 
         <div className="hidden items-center gap-5 lg:flex">
-          <Link href="/parent/login" className="text-sm text-ivory/75 transition-colors hover:text-gold">Parent login</Link>
+          <Link href="/parent/login" className="text-sm text-ivory/75 transition-colors hover:text-gold">Login</Link>
           <Link href={ENQUIRE}
             className="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-charcoal transition hover:brightness-105">
             Enquire

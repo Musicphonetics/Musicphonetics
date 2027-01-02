@@ -49,7 +49,7 @@ export function roadmapFor(instrument: string): RoadmapWeek[] {
     { title: "Week 1, Foundations", items: ["Correct posture & hold", "Your very first clean sound", "Feeling the beat", "A daily practice habit"] },
     { title: "Week 2, First progression", items: [chordy ? "Your first chords" : "Your first patterns", chordy ? "Changing between them" : "Steady control", "Timing & counting", "Playing slowly & cleanly"] },
     { title: "Week 3, Song building", items: ["The first section of your song", "Keeping tempo", chordy ? "Strumming / both hands together" : "Playing with feel", "Building confidence"] },
-    { title: "Week 4, Perform", items: ["Playing your song through", "Adding expression", "A little recording", "Your first performance moment"] },
+    { title: "Week 4, Perform", items: ["Playing your song through", "Adding expression", "Your first performance moment"] },
   ];
 }
 
